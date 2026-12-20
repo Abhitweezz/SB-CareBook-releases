@@ -3,7 +3,7 @@
   "versionCode": 6,
   "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v0.2.4-beta-b6.apk",
   "apkSizeBytes": 5641410,
-  "sha256": "5855eb3f8060cde1526d9de53516690686c5ab20406349238584459286f82204",
+  "sha256": "21e0318496b731f012747cda30010c443e958a99a9bc10836b7cccda3349cac3",
   "releaseDate": "2026-12-20",
   "whatsNew": [
     "Added flexible OTA changelog deserialization supporting both string and array manifest formats plus changelogText.",
