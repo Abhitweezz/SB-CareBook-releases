@@ -1,20 +1,25 @@
 {
-  "versionName": "0.2.4-beta",
-  "versionCode": 6,
-  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v0.2.4-beta-b6.apk",
-  "apkSizeBytes": 5641410,
-  "sha256": "21e0318496b731f012747cda30010c443e958a99a9bc10836b7cccda3349cac3",
+  "versionName": "0.2.5-beta",
+  "versionCode": 7,
+  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v0.2.5-beta-b7.apk",
+  "apkSizeBytes": 5674182,
+  "sha256": "563460f1624fff30ce8e33d15401257da654fa6f9da14b7fb034a6c15c0a2e8c",
   "releaseDate": "2026-12-20",
   "whatsNew": [
-    "Added flexible OTA changelog deserialization supporting both string and array manifest formats plus changelogText.",
-    "Added explicit concise diagnostics on manual Check for Updates (HTTP status, parse/timeout errors, and Local vs Remote version comparison)."
+    "Swipeable and draggable Kyant Backdrop 2.0.2 Liquid Glass bottom pill with rainbow edge refraction, haptic tab crossing ticks, and unique GPU tap animations.",
+    "Top-right corner spring reveal animation for Menu expanding directly from the menu button anchor.",
+    "Full Pixelated Characters collection (10 animated medical pixel buddies plus 4 expressive shapes) with live picker inside Appearance & Reading and wavy pull-to-refresh indicator.",
+    "Bespoke lightweight GPU animated clinic icons across Home, Book, Guide, and Menu (ticking clock hands, ringing handset, recording-dot video camera, Google Meet pulse, rewind loop, gift-box bounce, clinic beacon, tilting palette, and dotted download ring)."
   ],
   "whatsFixed": [
-    "Resolved cross-version version.json changelog schema conflict (String vs Array) that prevented v0.2.1-beta clients from parsing newer OTA manifests.",
-    "Hardened GitHub Actions publish workflow with strict fail-fast validation, canonical SB-CareBook-releases repo path, stale APK cleanup, and removal of silent ignore guards."
+    "Eliminated 94% Menu jank and thermal spikes by removing rotating polygon corner blobs, removing continuous full-screen blur/haze stacking, and pausing background animations while overlays are open.",
+    "Fixed cold-start ANR and double splash screen by removing the redundant blocking splash overlay and moving DataStore, Keystore vault, bundled JSON, and diagnostic disk I/O off the main thread.",
+    "Fixed Guide and Sana divider overlap inside the bottom glass pill with dedicated horizontal clearance.",
+    "Fixed Menu bottom footer clipping with proper navigation bar inset and scroll bottom padding.",
+    "Eliminated Book and About Doctor entry frame spikes with bulk-pixel cached asynchronous QR bitmap generation on a background dispatcher."
   ],
   "improvements": [
-    "Overall stability and performance improvements."
+    "Overall stability and performance improvements; reduced GPU load and battery temperature on 60Hz and 120Hz displays."
   ],
-  "changelogText": "What's New\n• Added flexible OTA changelog deserialization supporting both string and array manifest formats plus changelogText.\n• Added explicit concise diagnostics on manual Check for Updates (HTTP status, parse/timeout errors, and Local vs Remote version comparison).\n\nWhat's Fixed\n• Resolved cross-version version.json changelog schema conflict (String vs Array) that prevented v0.2.1-beta clients from parsing newer OTA manifests.\n• Hardened GitHub Actions publish workflow with strict fail-fast validation, canonical SB-CareBook-releases repo path, stale APK cleanup, and removal of silent ignore guards.\n\nImprovements\n• Overall stability and performance improvements."
+  "changelogText": "What's New\n• Swipeable and draggable Kyant Backdrop 2.0.2 Liquid Glass bottom pill with rainbow edge refraction, haptic tab crossing ticks, and unique GPU tap animations.\n• Top-right corner spring reveal animation for Menu expanding directly from the menu button anchor.\n• Full Pixelated Characters collection (10 animated medical pixel buddies plus 4 expressive shapes) with live picker inside Appearance & Reading and wavy pull-to-refresh indicator.\n• Bespoke lightweight GPU animated clinic icons across Home, Book, Guide, and Menu (ticking clock hands, ringing handset, recording-dot video camera, Google Meet pulse, rewind loop, gift-box bounce, clinic beacon, tilting palette, and dotted download ring).\n\nWhat's Fixed\n• Eliminated 94% Menu jank and thermal spikes by removing rotating polygon corner blobs, removing continuous full-screen blur/haze stacking, and pausing background animations while overlays are open.\n• Fixed cold-start ANR and double splash screen by removing the redundant blocking splash overlay and moving DataStore, Keystore vault, bundled JSON, and diagnostic disk I/O off the main thread.\n• Fixed Guide and Sana divider overlap inside the bottom glass pill with dedicated horizontal clearance.\n• Fixed Menu bottom footer clipping with proper navigation bar inset and scroll bottom padding.\n• Eliminated Book and About Doctor entry frame spikes with bulk-pixel cached asynchronous QR bitmap generation on a background dispatcher.\n\nImprovements\n• Overall stability and performance improvements; reduced GPU load and battery temperature on 60Hz and 120Hz displays."
 }

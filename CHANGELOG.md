@@ -1,5 +1,23 @@
 # SB Care Book Release Notes
 
+## v0.2.5-beta (Build 7) — 2026-12-20
+
+### What's New
+- Swipeable and draggable Kyant Backdrop 2.0.2 Liquid Glass bottom pill with rainbow edge refraction, haptic tab crossing ticks, and unique GPU tap animations.
+- Top-right corner spring reveal animation for Menu expanding directly from the menu button anchor.
+- Full Pixelated Characters collection (10 animated medical pixel buddies plus 4 expressive shapes) with live picker inside Appearance & Reading and wavy pull-to-refresh indicator.
+- Bespoke lightweight GPU animated clinic icons across Home, Book, Guide, and Menu (ticking clock hands, ringing handset, recording-dot video camera, Google Meet pulse, rewind loop, gift-box bounce, clinic beacon, tilting palette, and dotted download ring).
+
+### What's Fixed
+- Eliminated 94% Menu jank and thermal spikes by removing rotating polygon corner blobs, removing continuous full-screen blur/haze stacking, and pausing background animations while overlays are open.
+- Fixed cold-start ANR and double splash screen by removing the redundant blocking splash overlay and moving DataStore, Keystore vault, bundled JSON, and diagnostic disk I/O off the main thread.
+- Fixed Guide and Sana divider overlap inside the bottom glass pill with dedicated horizontal clearance.
+- Fixed Menu bottom footer clipping with proper navigation bar inset and scroll bottom padding.
+- Eliminated Book and About Doctor entry frame spikes with bulk-pixel cached asynchronous QR bitmap generation on a background dispatcher.
+
+### Improvements
+- Overall stability and performance improvements; reduced GPU load and battery temperature on 60Hz and 120Hz displays.
+
 ## v0.2.4-beta (Build 6) — 2026-12-20
 
 ### What's New
