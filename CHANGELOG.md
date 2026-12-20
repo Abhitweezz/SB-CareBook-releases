@@ -1,5 +1,26 @@
 # SB Care Book Release Notes
 
+## v0.2.6-beta (Build 8) — 2026-12-20
+
+### What's New
+- Hardened Android 14/15 one-shot OTA installer handshake with explicit BroadcastReceiver, clean stream fsync/close before commit, FileProvider install fallback, and lifecycle diagnostic logging.
+- Added 15-minute periodic background OTA polling with cached manifest warm-up, monochrome SB notification icon, and one-time Update Available notification opening directly into the updater.
+- Added 10-category procedural PCM tactile sound engine (glass marimba chimes, crystalline micro-ticks, soft pops, swoops, card flick, sync chime, celebratory booking chime, and soft error thud) synced to phone Ringer Mode with Appearance toggles.
+- Added dedicated Security screen in Menu with biometric vault lock, Auto-Lock Timeout (Immediate / 1 min / 5 min), Privacy Screen (FLAG_SECURE), AES-256 vault status badge, and cache clear action.
+- Added 1-tap Add to Calendar, Set Alarm (15 min prior via Android Clock), automatic 1-hour and 15-minute WorkManager reminders, and digital receipt sharing on receipts and upcoming booking cards.
+- Added Upcoming Consultation live countdown & readiness card, 7-Day Follow-up Eligibility Tracker, encrypted Saved Family Profiles with 1-tap Book auto-fill, private Questions for Doctor prep pad, Reschedule policy cards, Core Care Areas, and Verified Telemedicine Assurance on Home.
+- Added 6-stop smooth Reading Font slider (85%, 92%, 100%, 115%, 130%, 145%), directional top-left/top-right corner reveals, 3D EN/HI language pill flip, and animated bottom emblems across all 9 Menu sub-pages.
+
+### What's Fixed
+- Eliminated bottom Liquid Glass pill over-magnification and background text bleed-through across Light, Dark, Midnight, and Pure OLED themes using a tamed lens curve and frosted diffusion veil.
+- Eliminated transparent bleed-through behind Full-Screen Updater, Menu, and all sub-pages with high-opacity theme-aware frosted backdrops.
+- Fixed double-loading-screen feel with a single seamless 480ms GPU orbital intro matching the emerald launch window background.
+- Fixed Book tab entry spikes by keeping visited Book tab state alive across switches and debounced DataStore font slider commits off the main thread.
+- Replaced Video Call red recording dot with optical lens focus gleam, differentiated Audio Call sound arcs and Referral Gift sparkle glint, and added blinking eye and ringing bell micro-animations.
+
+### Improvements
+- Overall stability and performance improvements; reduced frame spikes, GPU load, and battery draw on 60Hz and 120Hz displays.
+
 ## v0.2.5-beta (Build 7) — 2026-12-20
 
 ### What's New
