@@ -1,6 +1,22 @@
 # SB Care Book Release Notes
 
-## v0.2.1-beta (Build 3)
+## v0.2.2-beta (Build 4) — 2026-12-20
+
+### What's New
+- Dual-layer automatic OTA updater with instant DataStore manifest caching and non-blocking live checks using CDN cache-busting.
+- Lock-aware full-screen update prompt displaying structured What's New, What's Fixed, and Stability & Performance cards with live download progress, speed readout, and SHA-256 verification.
+- Periodic WorkManager background update warm-up (6-hour flex) and throttled 20-minute app-resume checks.
+- Automated GitHub Actions release pipeline parsing structured `CHANGELOG.md` entries into validated `version.json` metadata.
+- Permanent repository release standards documented in `AGENTS.md` and `RELEASE_RULES.md`.
+
+### What's Fixed
+- Suppressed noisy offline update error popups during automatic startup checks while keeping manual error feedback inside Menu → App Updates.
+- Ensured `Later` dismisses the update prompt only for the active session without hiding it permanently.
+
+### Improvements
+- Overall stability and performance improvements.
+
+## v0.2.1-beta (Build 3) — 2026-12-20
 
 ### What's New
 - 3D flippable Doctor Profile card — tap to flip between Dr. Sadhana Biswas's credentials and a native scannable clinic portal QR code with OPD timings.
@@ -18,17 +34,5 @@
 - Fixed About Doctor timeline top clipping while scrolling and replaced developer preview copy inside the Appearance font slider.
 - Balanced the Theme Mode and Accent Palette grids into clean symmetric layouts and improved Biometric lock row alignment.
 
-Overall stability and performance improvements.
-
-## v0.2.0-beta (Build 2)
-
-### What's New
-- Live online appointment booking connected directly to clinic schedule, follow-up verification, and referral validation.
-- Real lab report attachments, UPI QR payment flow with screenshot upload, and dedicated Appointment Receipt screen.
-- Bundled Playfair Display, Plus Jakarta Sans, and Noto Sans Devanagari fonts with adaptive launcher icon and Dark/OLED logo disc fix.
-- Orion-style Bento Menu, Care Privilege flow, empty-first encrypted Records vault, and in-app OTA updater.
-
-### What's Fixed
-- Improved Hindi Devanagari line spacing and mandatory Privacy Policy & Terms consent validation.
-
-Overall stability and performance improvements.
+### Improvements
+- Overall stability and performance improvements.

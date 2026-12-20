@@ -1,17 +1,23 @@
 {
-  "versionCode": 3,
-  "versionName": "0.2.1-beta",
-  "apkUrl": "https://github.com/Abhitweezz/sb-carebook-releases/releases/download/v0.2.1-beta-b3/SB-Care-Book-v0.2.1-beta-b3.apk",
+  "versionName": "0.2.2-beta",
+  "versionCode": 4,
+  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/sb-carebook-releases/main/SB-Care-Book-v0.2.2-beta-b4.apk",
+  "apkSizeBytes": 5570059,
+  "sha256": "1cbf424c8e89c09f6d4267c7ddacac0f418e1a09d3f4f3f4fcd094cc49929cfb",
   "releaseDate": "2026-12-20",
-  "sha256": "3f948c6f7f21f429cfcee7ad5575ca0b024c4f464558b0b67932507416ac0768",
   "whatsNew": [
-    "Live appointment booking, lab report upload, and UPI QR payment",
-    "Real bundled Playfair Display, Plus Jakarta Sans & Noto Sans Devanagari fonts",
-    "Orion-style Bento Menu, Care Privilege, encrypted vault & OTA updater"
+    "Dual-layer automatic OTA updater with instant DataStore manifest caching and non-blocking live checks using CDN cache-busting.",
+    "Lock-aware full-screen update prompt displaying structured What's New, What's Fixed, and Stability & Performance cards with live download progress, speed readout, and SHA-256 verification.",
+    "Periodic WorkManager background update warm-up (6-hour flex) and throttled 20-minute app-resume checks.",
+    "Automated GitHub Actions release pipeline parsing structured `CHANGELOG.md` entries into validated `version.json` metadata.",
+    "Permanent repository release standards documented in `AGENTS.md` and `RELEASE_RULES.md`."
   ],
   "whatsFixed": [
-    "Warm Ivory circular logo disc for crisp Dark/OLED visibility",
-    "Removed placeholder records from fresh installs",
-    "Improved Hindi line spacing and mandatory consent validation"
-  ]
+    "Suppressed noisy offline update error popups during automatic startup checks while keeping manual error feedback inside Menu → App Updates.",
+    "Ensured `Later` dismisses the update prompt only for the active session without hiding it permanently."
+  ],
+  "improvements": [
+    "Overall stability and performance improvements."
+  ],
+  "changelog": "What's New\n• Dual-layer automatic OTA updater with instant DataStore manifest caching and non-blocking live checks using CDN cache-busting.\n• Lock-aware full-screen update prompt displaying structured What's New, What's Fixed, and Stability & Performance cards with live download progress, speed readout, and SHA-256 verification.\n• Periodic WorkManager background update warm-up (6-hour flex) and throttled 20-minute app-resume checks.\n• Automated GitHub Actions release pipeline parsing structured `CHANGELOG.md` entries into validated `version.json` metadata.\n• Permanent repository release standards documented in `AGENTS.md` and `RELEASE_RULES.md`.\n\nWhat's Fixed\n• Suppressed noisy offline update error popups during automatic startup checks while keeping manual error feedback inside Menu → App Updates.\n• Ensured `Later` dismisses the update prompt only for the active session without hiding it permanently.\n\nImprovements\n• Overall stability and performance improvements."
 }
