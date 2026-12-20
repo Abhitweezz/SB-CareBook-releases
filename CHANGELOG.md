@@ -1,5 +1,26 @@
 # SB Care Book Release Notes
 
+## v0.2.7-beta (Build 9) — 2026-12-20
+
+### What's New
+- Redesigned all 3 Surface Styles (Liquid Glass 3D frosted depth with specular highlight rim, opaque Material 3 tonal elevation, and flat architectural Minimal) across Light, Dark, Midnight, and Pure OLED.
+- Overhauled App Updates with a single unified version card, always-visible full structured changelog (What's New, What's Fixed, Improvements), Diagnostic Log export, and sleek lower update emblem.
+- Upgraded About Doctor CME Accreditation card explicitly clarifying continuing medical education (not a PG degree) with Medvarsity, GAPIO, AHERF, and Apollo Hospitals badges.
+- Redesigned Home Core Care Areas (full-width balanced card with specialty icons) and Verified Telemedicine Assurance credential card.
+- Added Baseline Profile (androidx.profileinstaller), previous ANR/crash exit-info stacktrace capture, [TOUCH] interaction logs, and debug-only StrictMode checks.
+
+### What's Fixed
+- Fixed critical ANR, black screen, and 4 GB native memory runaway caused by passing wavelength = 0.dp to LinearWavyProgressIndicator when decorative motion paused during overlays, Power Saver, or Reduce Motion (switched to flat progress indicators when paused).
+- Fixed lock/unlock black screen and RenderThread deadlock by releasing Backdrop capture on ON_STOP, gating sampling on non-zero bounds, and clamping directional reveal scale above 0.16f.
+- Eliminated duplicate getHealthFeed requests on cold start/resume via AtomicBoolean in-flight and 30-second freshness guards.
+- Reduced thread count by converting SoundHapticsEngine to a lazy Application singleton on Dispatchers.Default, reusing one shared OkHttpClient, and replacing raw DiagnosticLogger threads with a shared IO scope.
+- Fixed Splash screen tracking so DiagnosticLogger never stays stuck on Splash, decoupled Home pull-to-refresh from Menu open state, and hardened 1-shot OTA install with USER_ACTION_NOT_REQUIRED and ACTION_VIEW fallback.
+- Fixed top-left About Doctor directional close (removed top-right X button; collapses cleanly into top-left logo corner) and removed duplicate Security link from Appearance & Reading.
+- Removed boxed wavy progress bar under pixelated pull-to-refresh characters and extended smooth visibility hold (~820ms).
+
+### Improvements
+- Overall stability and performance improvements; smoother 60Hz/120Hz frame pacing and reduced battery heat.
+
 ## v0.2.6-beta (Build 8) — 2026-12-20
 
 ### What's New
