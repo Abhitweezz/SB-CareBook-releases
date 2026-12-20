@@ -1,5 +1,18 @@
 # SB Care Book Release Notes
 
+## v0.2.4-beta (Build 6) — 2026-12-20
+
+### What's New
+- Added flexible OTA changelog deserialization supporting both string and array manifest formats plus changelogText.
+- Added explicit concise diagnostics on manual Check for Updates (HTTP status, parse/timeout errors, and Local vs Remote version comparison).
+
+### What's Fixed
+- Resolved cross-version version.json changelog schema conflict (String vs Array) that prevented v0.2.1-beta clients from parsing newer OTA manifests.
+- Hardened GitHub Actions publish workflow with strict fail-fast validation, canonical SB-CareBook-releases repo path, stale APK cleanup, and removal of silent ignore guards.
+
+### Improvements
+- Overall stability and performance improvements.
+
 ## v0.2.3-beta (Build 5) — 2026-12-20
 
 ### What's New

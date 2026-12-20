@@ -1,27 +1,20 @@
 {
-  "versionName": "0.2.3-beta",
-  "versionCode": 5,
-  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/sb-carebook-releases/main/SB-Care-Book-v0.2.3-beta-b5.apk",
+  "versionName": "0.2.4-beta",
+  "versionCode": 6,
+  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v0.2.4-beta-b6.apk",
   "apkSizeBytes": 5641410,
-  "sha256": "a60bd323b657c448474b4901e67aadd3b382793e11f7b069b61eba8845e3c4bb",
+  "sha256": "5855eb3f8060cde1526d9de53516690686c5ab20406349238584459286f82204",
   "releaseDate": "2026-12-20",
   "whatsNew": [
-    "Unified 5-tab Liquid Glass bottom pill integrating Ask Sana with hairline divider, rainbow refraction, and gesture-safe lift.",
-    "Live WHO, MoHFW / PIB, and ICMR / AIIMS health advisories wired in Guide with Android Custom Tabs reading and offline caching.",
-    "Material 3 Expressive wavy progress indicators across OTA downloads, slot sync, and Ask Sana responses.",
-    "Always-on privacy-safe diagnostic ring-buffer logger with .txt export inside Menu → App Updates and version footer long-press.",
-    "Dynamic 60/120Hz refresh rate handshake and battery/power-save-aware decorative animation pausing.",
-    "Compact \"How It Works & Timings\" strip on Home and drifting organic corner accents on Bento Menu tiles."
+    "Added flexible OTA changelog deserialization supporting both string and array manifest formats plus changelogText.",
+    "Added explicit concise diagnostics on manual Check for Updates (HTTP status, parse/timeout errors, and Local vs Remote version comparison)."
   ],
   "whatsFixed": [
-    "Fixed Menu overlay touch deadlock using strict z-index layering so Bento tiles remain responsive.",
-    "Added contextual Back navigation (Menu → Records returns to Menu; bottom-tab switches return to previous tab).",
-    "Fixed Font Size Slider drag stutter by committing density/DataStore updates only on release.",
-    "Removed Seasonal Care alert banner and redundant Profile button from Home Hero and removed developer copy from Guide.",
-    "Equalized Surface Style cards and fixed full-width Book Consultation CTA alignment."
+    "Resolved cross-version version.json changelog schema conflict (String vs Array) that prevented v0.2.1-beta clients from parsing newer OTA manifests.",
+    "Hardened GitHub Actions publish workflow with strict fail-fast validation, canonical SB-CareBook-releases repo path, stale APK cleanup, and removal of silent ignore guards."
   ],
   "improvements": [
     "Overall stability and performance improvements."
   ],
-  "changelog": "What's New\n• Unified 5-tab Liquid Glass bottom pill integrating Ask Sana with hairline divider, rainbow refraction, and gesture-safe lift.\n• Live WHO, MoHFW / PIB, and ICMR / AIIMS health advisories wired in Guide with Android Custom Tabs reading and offline caching.\n• Material 3 Expressive wavy progress indicators across OTA downloads, slot sync, and Ask Sana responses.\n• Always-on privacy-safe diagnostic ring-buffer logger with .txt export inside Menu → App Updates and version footer long-press.\n• Dynamic 60/120Hz refresh rate handshake and battery/power-save-aware decorative animation pausing.\n• Compact \"How It Works & Timings\" strip on Home and drifting organic corner accents on Bento Menu tiles.\n\nWhat's Fixed\n• Fixed Menu overlay touch deadlock using strict z-index layering so Bento tiles remain responsive.\n• Added contextual Back navigation (Menu → Records returns to Menu; bottom-tab switches return to previous tab).\n• Fixed Font Size Slider drag stutter by committing density/DataStore updates only on release.\n• Removed Seasonal Care alert banner and redundant Profile button from Home Hero and removed developer copy from Guide.\n• Equalized Surface Style cards and fixed full-width Book Consultation CTA alignment.\n\nImprovements\n• Overall stability and performance improvements."
+  "changelogText": "What's New\n• Added flexible OTA changelog deserialization supporting both string and array manifest formats plus changelogText.\n• Added explicit concise diagnostics on manual Check for Updates (HTTP status, parse/timeout errors, and Local vs Remote version comparison).\n\nWhat's Fixed\n• Resolved cross-version version.json changelog schema conflict (String vs Array) that prevented v0.2.1-beta clients from parsing newer OTA manifests.\n• Hardened GitHub Actions publish workflow with strict fail-fast validation, canonical SB-CareBook-releases repo path, stale APK cleanup, and removal of silent ignore guards.\n\nImprovements\n• Overall stability and performance improvements."
 }
