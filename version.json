@@ -1,9 +1,9 @@
 {
-  "versionCode": 2,
-  "versionName": "0.2.0-beta",
-  "apkUrl": "https://github.com/Abhitweezz/sb-carebook-releases/releases/download/v0.2.0-beta-b2/SB-Care-Book-v0.2.0-beta-b2.apk",
+  "versionCode": 3,
+  "versionName": "0.2.1-beta",
+  "apkUrl": "https://github.com/Abhitweezz/sb-carebook-releases/releases/download/v0.2.1-beta-b3/SB-Care-Book-v0.2.1-beta-b3.apk",
   "releaseDate": "2026-12-20",
-  "sha256": "286644ec539621061af25c7316042f6ec5663706abc8394ec9ea8aedc6684b37",
+  "sha256": "3f948c6f7f21f429cfcee7ad5575ca0b024c4f464558b0b67932507416ac0768",
   "whatsNew": [
     "Live appointment booking, lab report upload, and UPI QR payment",
     "Real bundled Playfair Display, Plus Jakarta Sans & Noto Sans Devanagari fonts",
