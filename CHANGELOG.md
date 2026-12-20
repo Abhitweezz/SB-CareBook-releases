@@ -1,5 +1,25 @@
 # SB Care Book Release Notes
 
+## v0.2.3-beta (Build 5) — 2026-12-20
+
+### What's New
+- Unified 5-tab Liquid Glass bottom pill integrating Ask Sana with hairline divider, rainbow refraction, and gesture-safe lift.
+- Live WHO, MoHFW / PIB, and ICMR / AIIMS health advisories wired in Guide with Android Custom Tabs reading and offline caching.
+- Material 3 Expressive wavy progress indicators across OTA downloads, slot sync, and Ask Sana responses.
+- Always-on privacy-safe diagnostic ring-buffer logger with .txt export inside Menu → App Updates and version footer long-press.
+- Dynamic 60/120Hz refresh rate handshake and battery/power-save-aware decorative animation pausing.
+- Compact "How It Works & Timings" strip on Home and drifting organic corner accents on Bento Menu tiles.
+
+### What's Fixed
+- Fixed Menu overlay touch deadlock using strict z-index layering so Bento tiles remain responsive.
+- Added contextual Back navigation (Menu → Records returns to Menu; bottom-tab switches return to previous tab).
+- Fixed Font Size Slider drag stutter by committing density/DataStore updates only on release.
+- Removed Seasonal Care alert banner and redundant Profile button from Home Hero and removed developer copy from Guide.
+- Equalized Surface Style cards and fixed full-width Book Consultation CTA alignment.
+
+### Improvements
+- Overall stability and performance improvements.
+
 ## v0.2.2-beta (Build 4) — 2026-12-20
 
 ### What's New
