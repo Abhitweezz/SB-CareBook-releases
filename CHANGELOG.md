@@ -1,5 +1,27 @@
 # SB Care Book Release Notes
 
+## v1.1.0 (Build 12) — 2026-12-21
+
+### What's New
+- New Health hub organized into three calm tabs: Daily Care, Cycle, and Essentials.
+- Adaptive Women's Cycle & Ovulation tracker with Indian DD/MM/YYYY calendar date pickers, cycle ring, discreet reminders, Pause/Pregnancy mode, Save to Calendar, and Doctor Summary.
+- Meditation & Pranayama Studio with Anulom-Vilom, 4-7-8, Box Breathing, and Calm Timer modes, Repeat Session bell chime, Play/Pause and track switching, and 5 studio-recorded gapless ambient soundscapes (Himalayan Singing Bowl, Soft Rain, Flowing Stream, Forest Calm & Birds, Wind Chimes).
+- Daily Care suite combining Daily Vitals trends, local Medicine Reminders, Hydration tracking, and a BMI calculator.
+- Health Guides (live WHO, MoHFW, and ICMR advisories plus 6 offline bilingual guides) moved into the Menu hub.
+- Essentials Coming Soon preview highlighting curated Amazon partner picks with zero clinic markup.
+- Upgraded animated wellness icons including a sloshing water glass, blooming lotus, rippled droplet, and soft bloom chime.
+
+### What's Fixed
+- Restored missing tap sounds across Booking mode cards, date tiles, time slots, category cards, symptom chips, and action buttons.
+- Required explicit selection of Consultation Mode, Date, Time Slot, and Problem Category on Booking Step 1 before advancing to Step 2.
+- Standardized dates across Cycle, Health Guides, Records, Doctor Summaries, and App Updates to Indian DD/MM/YYYY format.
+- Cleaned up minor typography wraps, cycle header truncation, and duplicate signs on hydration buttons.
+
+### Improvements
+- Smoother 120 Hz scrolling across Health tabs by separating Cycle tracking and moving Health Guides to Menu.
+- Zero-frame LTPO idle auto-pause after 4 seconds across all new animated wellness icons.
+- Gapless, fade-smoothed, low-memory studio audio playback with automatic teardown on pause, close, or backgrounding.
+
 ## v1.0.1 (Build 11) — 2026-12-21
 
 ### What's New

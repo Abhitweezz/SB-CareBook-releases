@@ -1,22 +1,29 @@
 {
-  "versionName": "1.0.1",
-  "versionCode": 11,
-  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.0.1-b11.apk",
-  "apkSizeBytes": 5773566,
-  "sha256": "6943cdd2b7da230cd0964a542404abe9b673898121b012dfa6d4c30a3db0377f",
+  "versionName": "1.1.0",
+  "versionCode": 12,
+  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.1.0-b12.apk",
+  "apkSizeBytes": 8469599,
+  "sha256": "1ff053f9729a7fb5f061140adb71a872612d41beb13c9cebbd80449a4311a24b",
   "releaseDate": "2026-12-21",
   "whatsNew": [
-    "Five curated tactile sound packs (Sanctuary Glass, Bubble Pop, Cozy Kalimba, Crisp Pebble, and Pastel Bells) with instant live preview chimes inside Appearance & Reading.",
-    "Consistent gentle tap feedback across buttons, chips, and clickable cards throughout Book, My Records, Health Guide, Ask Sana, and Menu without double-firing.",
-    "Contextual topic icon badges next to every release-note highlight across App Updates and the full-screen updater.",
-    "Branded monochrome SB monogram status-bar icon paired with a circular clinic logo large icon across Update and Appointment Reminder notifications."
+    "New Health hub organized into three calm tabs: Daily Care, Cycle, and Essentials.",
+    "Adaptive Women's Cycle & Ovulation tracker with Indian DD/MM/YYYY calendar date pickers, cycle ring, discreet reminders, Pause/Pregnancy mode, Save to Calendar, and Doctor Summary.",
+    "Meditation & Pranayama Studio with Anulom-Vilom, 4-7-8, Box Breathing, and Calm Timer modes, Repeat Session bell chime, Play/Pause and track switching, and 5 studio-recorded gapless ambient soundscapes (Himalayan Singing Bowl, Soft Rain, Flowing Stream, Forest Calm & Birds, Wind Chimes).",
+    "Daily Care suite combining Daily Vitals trends, local Medicine Reminders, Hydration tracking, and a BMI calculator.",
+    "Health Guides (live WHO, MoHFW, and ICMR advisories plus 6 offline bilingual guides) moved into the Menu hub.",
+    "Essentials Coming Soon preview highlighting curated Amazon partner picks with zero clinic markup.",
+    "Upgraded animated wellness icons including a sloshing water glass, blooming lotus, rippled droplet, and soft bloom chime."
   ],
   "whatsFixed": [
-    "Fixed the Ask Sana welcome screen clipping the fourth item (Reschedule & Privacy) by making the onboarding body smoothly scrollable with keyboard-safe padding.",
-    "Switched tactile UI chimes to Media Volume with calibrated gain so hardware volume buttons adjust loudness reliably while still auto-muting in Silent and Vibrate modes, without pausing background music or podcasts."
+    "Restored missing tap sounds across Booking mode cards, date tiles, time slots, category cards, symptom chips, and action buttons.",
+    "Required explicit selection of Consultation Mode, Date, Time Slot, and Problem Category on Booking Step 1 before advancing to Step 2.",
+    "Standardized dates across Cycle, Health Guides, Records, Doctor Summaries, and App Updates to Indian DD/MM/YYYY format.",
+    "Cleaned up minor typography wraps, cycle header truncation, and duplicate signs on hydration buttons."
   ],
   "improvements": [
-    "Improved background memory retention by capping image cache size and releasing disposable caches when the app moves out of view so it stays warm in RAM longer."
+    "Smoother 120 Hz scrolling across Health tabs by separating Cycle tracking and moving Health Guides to Menu.",
+    "Zero-frame LTPO idle auto-pause after 4 seconds across all new animated wellness icons.",
+    "Gapless, fade-smoothed, low-memory studio audio playback with automatic teardown on pause, close, or backgrounding."
   ],
-  "changelogText": "What's New\n• Five curated tactile sound packs (Sanctuary Glass, Bubble Pop, Cozy Kalimba, Crisp Pebble, and Pastel Bells) with instant live preview chimes inside Appearance & Reading.\n• Consistent gentle tap feedback across buttons, chips, and clickable cards throughout Book, My Records, Health Guide, Ask Sana, and Menu without double-firing.\n• Contextual topic icon badges next to every release-note highlight across App Updates and the full-screen updater.\n• Branded monochrome SB monogram status-bar icon paired with a circular clinic logo large icon across Update and Appointment Reminder notifications.\n\nWhat's Fixed\n• Fixed the Ask Sana welcome screen clipping the fourth item (Reschedule & Privacy) by making the onboarding body smoothly scrollable with keyboard-safe padding.\n• Switched tactile UI chimes to Media Volume with calibrated gain so hardware volume buttons adjust loudness reliably while still auto-muting in Silent and Vibrate modes, without pausing background music or podcasts.\n\nImprovements\n• Improved background memory retention by capping image cache size and releasing disposable caches when the app moves out of view so it stays warm in RAM longer."
+  "changelogText": "What's New\n• New Health hub organized into three calm tabs: Daily Care, Cycle, and Essentials.\n• Adaptive Women's Cycle & Ovulation tracker with Indian DD/MM/YYYY calendar date pickers, cycle ring, discreet reminders, Pause/Pregnancy mode, Save to Calendar, and Doctor Summary.\n• Meditation & Pranayama Studio with Anulom-Vilom, 4-7-8, Box Breathing, and Calm Timer modes, Repeat Session bell chime, Play/Pause and track switching, and 5 studio-recorded gapless ambient soundscapes (Himalayan Singing Bowl, Soft Rain, Flowing Stream, Forest Calm & Birds, Wind Chimes).\n• Daily Care suite combining Daily Vitals trends, local Medicine Reminders, Hydration tracking, and a BMI calculator.\n• Health Guides (live WHO, MoHFW, and ICMR advisories plus 6 offline bilingual guides) moved into the Menu hub.\n• Essentials Coming Soon preview highlighting curated Amazon partner picks with zero clinic markup.\n• Upgraded animated wellness icons including a sloshing water glass, blooming lotus, rippled droplet, and soft bloom chime.\n\nWhat's Fixed\n• Restored missing tap sounds across Booking mode cards, date tiles, time slots, category cards, symptom chips, and action buttons.\n• Required explicit selection of Consultation Mode, Date, Time Slot, and Problem Category on Booking Step 1 before advancing to Step 2.\n• Standardized dates across Cycle, Health Guides, Records, Doctor Summaries, and App Updates to Indian DD/MM/YYYY format.\n• Cleaned up minor typography wraps, cycle header truncation, and duplicate signs on hydration buttons.\n\nImprovements\n• Smoother 120 Hz scrolling across Health tabs by separating Cycle tracking and moving Health Guides to Menu.\n• Zero-frame LTPO idle auto-pause after 4 seconds across all new animated wellness icons.\n• Gapless, fade-smoothed, low-memory studio audio playback with automatic teardown on pause, close, or backgrounding."
 }
