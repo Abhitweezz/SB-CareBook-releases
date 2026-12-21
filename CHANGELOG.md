@@ -1,31 +1,46 @@
 # SB Care Book Release Notes
 
+## v1.0.1 (Build 11) — 2026-12-21
+
+### What's New
+- Five curated tactile sound packs (Sanctuary Glass, Bubble Pop, Cozy Kalimba, Crisp Pebble, and Pastel Bells) with instant live preview chimes inside Appearance & Reading.
+- Consistent gentle tap feedback across buttons, chips, and clickable cards throughout Book, My Records, Health Guide, Ask Sana, and Menu without double-firing.
+- Contextual topic icon badges next to every release-note highlight across App Updates and the full-screen updater.
+- Branded monochrome SB monogram status-bar icon paired with a circular clinic logo large icon across Update and Appointment Reminder notifications.
+
+### What's Fixed
+- Fixed the Ask Sana welcome screen clipping the fourth item (Reschedule & Privacy) by making the onboarding body smoothly scrollable with keyboard-safe padding.
+- Switched tactile UI chimes to Media Volume with calibrated gain so hardware volume buttons adjust loudness reliably while still auto-muting in Silent and Vibrate modes, without pausing background music or podcasts.
+
+### Improvements
+- Improved background memory retention by capping image cache size and releasing disposable caches when the app moves out of view so it stays warm in RAM longer.
+
 ## v1.0.0 (Build 10) — 2026-12-21
 
 ### What's New
-- First stable public release of SB Care Book — Dr. Sadhana Biswas Clinic's native Android patient app (100% Pure Kotlin + Jetpack Compose + Material 3).
-- Complete 2-step consultation booking with live slots, Self/Family & New/7-Day Follow-up (Audio ₹100 / Video ₹150) flows, mandatory Email & City parity with confirmation receipts, symmetric 2×4 Problem Category grid with bilingual Quick-Fill Symptom Templates, BharatPe UPI intent/QR payment, and instant Receipt Card with Calendar, Alarm, Copy ID, Share, and WhatsApp actions.
-- Smart media upload policy accepting JPG/PNG/WEBP images and PDFs (up to 3 MB, untouched) for medical reports and images only for payment proof — explicitly rejecting MP4/video files — with high-clarity 1600px / 84% JPEG server compression (stepping down only to stay under 2.5 MB) while keeping local saved receipts at full fidelity.
-- Luminous zero-bleed Liquid Glass bottom dock (Home, Book, Records, Guide, Sana) with rainbow prism rim, press-and-hold dock-local chromatic magnifying lens, expressive damped spring interactions, 3 distinct Surface Styles (Liquid Glass, Material 3, Minimal), 4 themes (Light, Dark, Midnight, Pure OLED), 6 accent presets, and 6-stop reading font scaler.
-- Push-down Pixelated Pull-to-Refresh (~1.4s smooth hold) with 10 animated medical pixel buddies, 4 expressive shapes, and live Characters picker across Home, Book, Records, and Guide.
-- Ask Sana warm bilingual clinic receptionist backed by the live clinic endpoint (multi-turn context, quick prompts, capabilities card, zero robotic AI badges, and helpful app troubleshooting fallback).
-- AES-256 encrypted My Records vault with 3-point server verification, Upcoming Consultation countdown, 7-Day Follow-up tracker, Family Profiles with fanning animated icon, private Doctor Prep Pad, and dedicated Security suite (Biometric Lock, Auto-Lock timeout, Privacy Screen FLAG_SECURE).
-- Live WHO, MoHFW / PIB, and ICMR / AIIMS Health Guide advisories with Custom Tabs reader and 6 offline bilingual guides; Home Hero with authentic clinic positioning and CME badges; 3D flippable Doctor Profile card clarifying Medvarsity / GAPIO / AHERF / Apollo Hospitals CME accreditation.
-- Flagship structured changelog design across App Updates and the full-screen lock-aware OTA updater featuring distinct section cards (What's New, What's Fixed, Improvements), section filter chips, and expandable Highlights / Full Notes view.
-- Bespoke GPU-only animated icons (locking Security shield with scanning sheen, flipping Book Calendar, peeking My Records Folder, animated Family Profiles, ringing Audio, lens Video, blinking eye visits badge), 10-category procedural tactile sound engine, and 15-minute background OTA checks.
+- First stable public release of SB Care Book for Dr. Sadhana Biswas Clinic, crafted natively for fast, calm Android performance.
+- Complete 2-step online consultation booking with live slots, Self and Family options, New and 7-Day Follow-up rates (Audio ₹100 / Video ₹150), Email and City confirmation receipts, structured concern categories with quick symptom templates, UPI payment, and instant receipt sharing.
+- Smart medical report uploads supporting JPG, PNG, WEBP images and PDFs (up to 3 MB, kept untouched), with sharp image optimization for cloud uploads while saved local receipts stay full fidelity.
+- Refined zero-bleed Liquid Glass navigation dock (Home, Book, Records, Guide, Sana) with rainbow edge sheen, press-and-hold magnifying lens, 3 surface styles, 4 themes (Light, Dark, Midnight, Pure OLED), 6 accent palettes, and a 6-stop reading font slider.
+- Push-down pixelated Pull-to-Refresh with 10 animated medical buddies, 4 expressive shapes, and a live character picker across core tabs.
+- Ask Sana warm bilingual clinic receptionist with multi-turn replies, quick prompts, capabilities overview, and helpful clinic guidance.
+- Encrypted My Records vault with 3-point lookup, upcoming consultation countdown, 7-day follow-up tracker, Family Profiles, private doctor prep notes, and dedicated Security settings (Biometric Lock, Auto-Lock timeout, Privacy Screen).
+- Live WHO, MoHFW / PIB, and ICMR / AIIMS Health Guide advisories with in-app reading and 6 offline bilingual guides, plus a 3D flippable Doctor Profile card detailing continuing medical education credentials.
+- Structured release notes across App Updates and the full-screen lock-aware updater with section filters and expandable highlights.
+- Bespoke animated icons across the app, procedural tactile sound engine, and automatic 15-minute background update checks.
 
 ### What's Fixed
-- Added missing Email Address and City / Area fields to CreateBookingRequest and BookScreen to restore full confirmation email and Google Sheet column parity with Code_v16.9_final.js.
-- Added bulletproof ClinicRules.normalizeSlotTime() parsing Google Sheets ISO UTC (1899-12-30T...Z), JS Date strings, and 24-hour times into clean IST 12-hour AM/PM labels across My Records, Receipts, Calendar, and Alarm intents.
-- Fixed Book Step 1 to Step 2 transitions keeping the previous scroll position (now smoothly scrolls to top) and sanitized all file/picker failures into friendly EN/HI messages with zero raw ENOENT or system path leaks.
-- Eliminated legible background text bleed-through inside the resting Liquid Glass bottom pill, top bar, and open frosted overlays across Light, Dark, Midnight, and Pure OLED themes, plus isolated magnifying lens refraction strictly to a dock-local backdrop.
-- Fixed typography wraps and contrast on the Home Hero subtitle, Book Lab Reports subtitle, Records Vault subtitle, centered Step 2 summary pill, and Pure OLED timings bar.
-- Fixed pull-to-refresh pixel character overlapping headings via physical push-down translation, fixed Ask Sana multi-turn Gemini proxy role (assistant to model), removed AI source badges from chat bubbles, and corrected 7-Day Follow-up fees (Audio ₹100 / Video ₹150).
-- Resolved prior critical ANR/OOM from paused wavy progress indicators passing zero wavelength, lock/unlock RenderThread deadlocks, duplicate cold-start OTA/feed requests, and MainThread disk I/O in DiagnosticLogger (zero StrictMode violations).
-- Fixed scrolled Menu Hub row hit-testing, blocked ghost touch pass-through from frosted overlays to the Top Bar logo beneath, fixed Book Step 1 mode rows displaying ₹0 instead of ₹100/₹150 for 7-Day Follow-up, and shortened the Home assurance pill to Reg. B.A.M.S. to eliminate truncation.
+- Restored Email Address and City fields during booking for complete confirmation emails and clinic record accuracy.
+- Normalized appointment slot times so every booking displays a clean 12-hour AM/PM time across Records, Receipts, Calendar, and Alarm shortcuts.
+- Scrolled Step 2 smoothly back to the top when advancing from Step 1, and replaced technical file picker messages with friendly bilingual alerts.
+- Eliminated background text bleed-through inside the resting Liquid Glass navigation bar, top header, and frosted sheets across all themes.
+- Refined headline wrapping, subtitle length, Step 2 summary alignment, and dark-mode timings contrast across Home, Book, and Records.
+- Prevented pull-to-refresh characters from overlapping headings, removed technical labels from Ask Sana chat bubbles, and fixed 7-Day Follow-up fee labels on mode cards.
+- Resolved startup freezes, lock/unlock black screens, duplicate startup network requests, and background disk-write stalls.
+- Fixed scrolled Menu row taps on high-refresh devices, blocked ghost taps through frosted overlays to the header logo, and shortened the Home assurance badge so it never truncates.
 
 ### Improvements
-- Overall stability and performance improvements: bounded QHD+ Coil drawable downsampling and RGB_565 decoding for opaque photos, eliminated idle RenderEffect FBO stalls (0.00% idle jank, locked 60Hz/120Hz frame pacing), automatic 4-second idle ambient animation pause so 120Hz LTPO displays drop refresh rate while reading, Baseline Profiles, and lower thermal/battery load.
+- Overall stability and performance improvements: sharper memory-efficient image decoding, smooth 60 Hz and 120 Hz frame pacing, automatic 4-second idle animation pause for lower battery and heat on LTPO displays, and faster app startup.
 
 ## v0.2.7-beta (Build 9) — 2026-12-20
 
