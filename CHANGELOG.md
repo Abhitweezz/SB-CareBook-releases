@@ -1,5 +1,26 @@
 # SB CareBook Release Notes
 
+## v1.2.0 (Build 15) — 2026-12-23
+
+### What's New
+- Neural AI Voice Coach (English & Hindi) for Guided Stretches and Her Care routines with routine intro, step-by-step pose procedure, and audio-synced Inhale/Exhale cues.
+- Overhauled Meditation Studio with idle start, practice-styled 3-2-1 lead-in, true Pause/Resume, Reset, incoming call auto-pause, and unguided Open Meditation timer.
+- Background OTA updater via WorkManager with live progress notification and instant no-cache update detection on launch.
+- Rotating daily wellness & doctor tip notifications with visual attachments and deep-link actions (toggleable in Settings).
+- Auto-triggered Hero Feature Spotlight Tour on major feature updates without interrupting minor hotfixes.
+
+### What's Fixed
+- Fixed Meditation Studio overheating, toggle jitter, Open Meditation 5-second loop, and persistent media notification on close.
+- Fixed Daily Care Hold-to-Drag auto-scroll speed, bottom-dock stall, and accidental Pull-to-Refresh triggers.
+- Fixed All Health Data back navigation so Vitals, Steps, Sleep, and Improve links return to Overview instead of Daily Care home.
+- Fixed Her Care and Doctor Share buttons to launch the native Android Share Sheet instead of silent clipboard copy.
+- Fixed duplicate notification alerts and Step Tracker paused-permission status text.
+
+### Improvements
+- Moved Step Tracker Goal and Sleep Tracker Times into clean inline card controls.
+- Eliminated Guided Stretches entry lag with background pose thumbnail caching.
+- Improved audio focus handling, lifecycle cleanup, and release shrinking with zero Location or Microphone permissions.
+
 ## v1.1.2 (Build 14) — 2026-12-23
 
 ### What's New

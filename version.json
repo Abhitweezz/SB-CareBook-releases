@@ -1,29 +1,28 @@
 {
-  "versionName": "1.1.2",
-  "versionCode": 14,
-  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.1.2-b14.apk",
-  "apkSizeBytes": 72008837,
-  "sha256": "2803147e71ddeda998d76b9f4b6853c9621ec101bb920b827ecfae8560a303b8",
+  "versionName": "1.2.0",
+  "versionCode": 15,
+  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.2.0-b15.apk",
+  "apkSizeBytes": 80423135,
+  "sha256": "84a158679edb5632e6763c5916cd4d09dfee4f13622e19e40cbd44f0bca9194f",
   "releaseDate": "2026-12-23",
   "whatsNew": [
-    "Daily Care Hub with unified Daily Wellness Score, 4 progress rings (Steps, Water, Sleep, Medications), mood check-in, and hold-and-drag card reordering, paired with the All Health Data overview (Today/7D/30D trends and doctor share report).",
-    "Upgraded Sleep Tracker with 0–100 Sleep Score, selectable 3D Sleep Animals with 7-day verification, 7-day trend chart, 90-minute Sleep Cycle Planner, and room light check.",
-    "Redesigned Vitals Hub featuring 6 themed cards with instant °C / °F switching, Smart Hydration with ICMR-NIN targets and ml / L formatting, and Medication Manager with CameraX blister-strip scanner.",
-    "Her Care & Guided Stretches with custom pose illustrations, cycle and pregnancy guidance, and an interactive hold/breath timer, plus Breathing Studio with 7 clinical modes and 15 gapless stereo soundscapes.",
-    "Redesigned flagship \"You're Up to Date\" status card in App Updates and updated launcher app name to SB CareBook."
+    "Neural AI Voice Coach (English & Hindi) for Guided Stretches and Her Care routines with routine intro, step-by-step pose procedure, and audio-synced Inhale/Exhale cues.",
+    "Overhauled Meditation Studio with idle start, practice-styled 3-2-1 lead-in, true Pause/Resume, Reset, incoming call auto-pause, and unguided Open Meditation timer.",
+    "Background OTA updater via WorkManager with live progress notification and instant no-cache update detection on launch.",
+    "Rotating daily wellness & doctor tip notifications with visual attachments and deep-link actions (toggleable in Settings).",
+    "Auto-triggered Hero Feature Spotlight Tour on major feature updates without interrupting minor hotfixes."
   ],
   "whatsFixed": [
-    "Eliminated the brief box-inside-box drop shadow flash across all 7 Daily Care cards when releasing after hold-and-drag by decoupling shadow elevation from glass opacity.",
-    "Hardened Step Tracker wrist-shake rejection with 12-step rhythmic cadence gating, interval variance checks, Gyroscope + Linear Accelerometer guards, and Activity Transition suppression.",
-    "Suppressed Her Care and Medications legal consent modals during Onboarding and App Tour so they only appear when explicitly opened by the user.",
-    "Fixed false medicine OCR detections on non-medicine screenshots using stricter fuzzy similarity (>= 0.86), short-token exact matching, stopword filtering, and pharmaceutical context gating.",
-    "Removed the redundant top-bar Add pill in Medicine Manager so only one clean Add Medicine action appears.",
-    "Restored tactile tap sounds across Onboarding, What's New, and App Spotlight Tour controls."
+    "Fixed Meditation Studio overheating, toggle jitter, Open Meditation 5-second loop, and persistent media notification on close.",
+    "Fixed Daily Care Hold-to-Drag auto-scroll speed, bottom-dock stall, and accidental Pull-to-Refresh triggers.",
+    "Fixed All Health Data back navigation so Vitals, Steps, Sleep, and Improve links return to Overview instead of Daily Care home.",
+    "Fixed Her Care and Doctor Share buttons to launch the native Android Share Sheet instead of silent clipboard copy.",
+    "Fixed duplicate notification alerts and Step Tracker paused-permission status text."
   ],
   "improvements": [
-    "Displays intuitive step distances in meters when under 1.0 km (e.g., 100 m) and kilometers for 1.0 km and above across Steps, Daily Care Hub, and All Health Data.",
-    "Deferred non-UI initialization past the first rendered frame in Meditation Studio and Step Tracker for faster screen entry.",
-    "Configured real-device ABI packaging (arm64-v8a and armeabi-v7a) to strip unused emulator binaries, updated compatible AndroidX/Play Services/CameraX/networking libraries, and removed Export Diagnostic Log from the patient-facing App Updates screen."
+    "Moved Step Tracker Goal and Sleep Tracker Times into clean inline card controls.",
+    "Eliminated Guided Stretches entry lag with background pose thumbnail caching.",
+    "Improved audio focus handling, lifecycle cleanup, and release shrinking with zero Location or Microphone permissions."
   ],
-  "changelogText": "What's New\n• Daily Care Hub with unified Daily Wellness Score, 4 progress rings (Steps, Water, Sleep, Medications), mood check-in, and hold-and-drag card reordering, paired with the All Health Data overview (Today/7D/30D trends and doctor share report).\n• Upgraded Sleep Tracker with 0–100 Sleep Score, selectable 3D Sleep Animals with 7-day verification, 7-day trend chart, 90-minute Sleep Cycle Planner, and room light check.\n• Redesigned Vitals Hub featuring 6 themed cards with instant °C / °F switching, Smart Hydration with ICMR-NIN targets and ml / L formatting, and Medication Manager with CameraX blister-strip scanner.\n• Her Care & Guided Stretches with custom pose illustrations, cycle and pregnancy guidance, and an interactive hold/breath timer, plus Breathing Studio with 7 clinical modes and 15 gapless stereo soundscapes.\n• Redesigned flagship \"You're Up to Date\" status card in App Updates and updated launcher app name to SB CareBook.\n\nWhat's Fixed\n• Eliminated the brief box-inside-box drop shadow flash across all 7 Daily Care cards when releasing after hold-and-drag by decoupling shadow elevation from glass opacity.\n• Hardened Step Tracker wrist-shake rejection with 12-step rhythmic cadence gating, interval variance checks, Gyroscope + Linear Accelerometer guards, and Activity Transition suppression.\n• Suppressed Her Care and Medications legal consent modals during Onboarding and App Tour so they only appear when explicitly opened by the user.\n• Fixed false medicine OCR detections on non-medicine screenshots using stricter fuzzy similarity (>= 0.86), short-token exact matching, stopword filtering, and pharmaceutical context gating.\n• Removed the redundant top-bar Add pill in Medicine Manager so only one clean Add Medicine action appears.\n• Restored tactile tap sounds across Onboarding, What's New, and App Spotlight Tour controls.\n\nImprovements\n• Displays intuitive step distances in meters when under 1.0 km (e.g., 100 m) and kilometers for 1.0 km and above across Steps, Daily Care Hub, and All Health Data.\n• Deferred non-UI initialization past the first rendered frame in Meditation Studio and Step Tracker for faster screen entry.\n• Configured real-device ABI packaging (arm64-v8a and armeabi-v7a) to strip unused emulator binaries, updated compatible AndroidX/Play Services/CameraX/networking libraries, and removed Export Diagnostic Log from the patient-facing App Updates screen."
+  "changelogText": "What's New\n• Neural AI Voice Coach (English & Hindi) for Guided Stretches and Her Care routines with routine intro, step-by-step pose procedure, and audio-synced Inhale/Exhale cues.\n• Overhauled Meditation Studio with idle start, practice-styled 3-2-1 lead-in, true Pause/Resume, Reset, incoming call auto-pause, and unguided Open Meditation timer.\n• Background OTA updater via WorkManager with live progress notification and instant no-cache update detection on launch.\n• Rotating daily wellness & doctor tip notifications with visual attachments and deep-link actions (toggleable in Settings).\n• Auto-triggered Hero Feature Spotlight Tour on major feature updates without interrupting minor hotfixes.\n\nWhat's Fixed\n• Fixed Meditation Studio overheating, toggle jitter, Open Meditation 5-second loop, and persistent media notification on close.\n• Fixed Daily Care Hold-to-Drag auto-scroll speed, bottom-dock stall, and accidental Pull-to-Refresh triggers.\n• Fixed All Health Data back navigation so Vitals, Steps, Sleep, and Improve links return to Overview instead of Daily Care home.\n• Fixed Her Care and Doctor Share buttons to launch the native Android Share Sheet instead of silent clipboard copy.\n• Fixed duplicate notification alerts and Step Tracker paused-permission status text.\n\nImprovements\n• Moved Step Tracker Goal and Sleep Tracker Times into clean inline card controls.\n• Eliminated Guided Stretches entry lag with background pose thumbnail caching.\n• Improved audio focus handling, lifecycle cleanup, and release shrinking with zero Location or Microphone permissions."
 }
