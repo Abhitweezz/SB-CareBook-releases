@@ -1,4 +1,26 @@
-# SB Care Book Release Notes
+# SB CareBook Release Notes
+
+## v1.1.2 (Build 14) — 2026-12-23
+
+### What's New
+- Daily Care Hub with unified Daily Wellness Score, 4 progress rings (Steps, Water, Sleep, Medications), mood check-in, and hold-and-drag card reordering, paired with the All Health Data overview (Today/7D/30D trends and doctor share report).
+- Upgraded Sleep Tracker with 0–100 Sleep Score, selectable 3D Sleep Animals with 7-day verification, 7-day trend chart, 90-minute Sleep Cycle Planner, and room light check.
+- Redesigned Vitals Hub featuring 6 themed cards with instant °C / °F switching, Smart Hydration with ICMR-NIN targets and ml / L formatting, and Medication Manager with CameraX blister-strip scanner.
+- Her Care & Guided Stretches with custom pose illustrations, cycle and pregnancy guidance, and an interactive hold/breath timer, plus Breathing Studio with 7 clinical modes and 15 gapless stereo soundscapes.
+- Redesigned flagship "You're Up to Date" status card in App Updates and updated launcher app name to SB CareBook.
+
+### What's Fixed
+- Eliminated the brief box-inside-box drop shadow flash across all 7 Daily Care cards when releasing after hold-and-drag by decoupling shadow elevation from glass opacity.
+- Hardened Step Tracker wrist-shake rejection with 12-step rhythmic cadence gating, interval variance checks, Gyroscope + Linear Accelerometer guards, and Activity Transition suppression.
+- Suppressed Her Care and Medications legal consent modals during Onboarding and App Tour so they only appear when explicitly opened by the user.
+- Fixed false medicine OCR detections on non-medicine screenshots using stricter fuzzy similarity (>= 0.86), short-token exact matching, stopword filtering, and pharmaceutical context gating.
+- Removed the redundant top-bar Add pill in Medicine Manager so only one clean Add Medicine action appears.
+- Restored tactile tap sounds across Onboarding, What's New, and App Spotlight Tour controls.
+
+### Improvements
+- Displays intuitive step distances in meters when under 1.0 km (e.g., 100 m) and kilometers for 1.0 km and above across Steps, Daily Care Hub, and All Health Data.
+- Deferred non-UI initialization past the first rendered frame in Meditation Studio and Step Tracker for faster screen entry.
+- Configured real-device ABI packaging (arm64-v8a and armeabi-v7a) to strip unused emulator binaries, updated compatible AndroidX/Play Services/CameraX/networking libraries, and removed Export Diagnostic Log from the patient-facing App Updates screen.
 
 ## v1.1.1 (Build 13) — 2026-12-23
 
