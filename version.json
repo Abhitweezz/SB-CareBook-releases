@@ -1,29 +1,33 @@
 {
-  "versionName": "1.1.0",
-  "versionCode": 12,
-  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.1.0-b12.apk",
-  "apkSizeBytes": 8469599,
-  "sha256": "1ff053f9729a7fb5f061140adb71a872612d41beb13c9cebbd80449a4311a24b",
-  "releaseDate": "2026-12-21",
+  "versionName": "1.1.1",
+  "versionCode": 13,
+  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.1.1-b13.apk",
+  "apkSizeBytes": 94540712,
+  "sha256": "b270bb3e658d53f7f246d06c739b6690118a7b7897b01a8a7382108c60f0d510",
+  "releaseDate": "2026-12-23",
   "whatsNew": [
-    "New Health hub organized into three calm tabs: Daily Care, Cycle, and Essentials.",
-    "Adaptive Women's Cycle & Ovulation tracker with Indian DD/MM/YYYY calendar date pickers, cycle ring, discreet reminders, Pause/Pregnancy mode, Save to Calendar, and Doctor Summary.",
-    "Meditation & Pranayama Studio with Anulom-Vilom, 4-7-8, Box Breathing, and Calm Timer modes, Repeat Session bell chime, Play/Pause and track switching, and 5 studio-recorded gapless ambient soundscapes (Himalayan Singing Bowl, Soft Rain, Flowing Stream, Forest Calm & Birds, Wind Chimes).",
-    "Daily Care suite combining Daily Vitals trends, local Medicine Reminders, Hydration tracking, and a BMI calculator.",
-    "Health Guides (live WHO, MoHFW, and ICMR advisories plus 6 offline bilingual guides) moved into the Menu hub.",
-    "Essentials Coming Soon preview highlighting curated Amazon partner picks with zero clinic markup.",
-    "Upgraded animated wellness icons including a sloshing water glass, blooming lotus, rippled droplet, and soft bloom chime."
+    "Daily Care Hub with unified Daily Wellness Score, 4 progress rings (Steps, Water, Sleep, Medications), and hold-and-drag card reordering, paired with the All Health Data overview (Today/7D/30D trends, weighted score breakdown, and doctor share report).",
+    "Redesigned Vitals Hub featuring 6 themed cards with custom icons (BP, Sugar, SpO2, Heart Rate, Weight, Temperature) and instant °C / °F unit switching.",
+    "Upgraded Sleep Tracker with 0–100 Sleep Score, user-selectable 3D Sleep Animals with 7-day on-device verification, 7-day trend chart, 90-minute Sleep Cycle Planner, Live Room Light Check, and custom bedtime reminders.",
+    "Steps & Activity tracking with on-device motion filtering, hourly and 7-day charts, and direct system permission prompt.",
+    "Smart Hydration tracker with ICMR-NIN daily targets, ml / L formatting, inline goal control, and daytime reminders.",
+    "Medication Manager with CameraX blister-strip scanner (1x/2x zoom, tap-to-focus, torch, gallery import) and offline fuzzy drug search.",
+    "Her Care & Guided Stretches with custom pose illustrations, cycle and pregnancy guidance, and an interactive hold/breath timer.",
+    "Breathing Studio with 7 clinical modes, calm hold-pause control, 15 gapless stereo soundscapes, and 5 custom vector mood faces.",
+    "Swipe navigation across main tabs and Health sections, full-screen onboarding, \"What's New\" sheet, and multi-tab App Tour.",
+    "About Doctor CME updated with Gynaecology & Obstetrics specialization and a continuous career timeline, plus an offline bilingual Legal & Privacy Center aligned with the DPDP Act."
   ],
   "whatsFixed": [
-    "Restored missing tap sounds across Booking mode cards, date tiles, time slots, category cards, symptom chips, and action buttons.",
-    "Required explicit selection of Consultation Mode, Date, Time Slot, and Problem Category on Booking Step 1 before advancing to Step 2.",
-    "Standardized dates across Cycle, Health Guides, Records, Doctor Summaries, and App Updates to Indian DD/MM/YYYY format.",
-    "Cleaned up minor typography wraps, cycle header truncation, and duplicate signs on hydration buttons."
+    "Unified Daily Wellness Score calculation across Daily Care Hub and All Health Data to eliminate score mismatches.",
+    "Fixed BMI Height and Weight keyboard overlap with IME-safe padding and automatic bottom dock hiding while typing.",
+    "Preserved selected and detected Sleep Animal data when toggling bedtime reminders across midnight boundaries.",
+    "Replaced placeholder animal drawings with crisp MIT-licensed Microsoft Fluent 3D assets."
   ],
   "improvements": [
-    "Smoother 120 Hz scrolling across Health tabs by separating Cycle tracking and moving Health Guides to Menu.",
-    "Zero-frame LTPO idle auto-pause after 4 seconds across all new animated wellness icons.",
-    "Gapless, fade-smoothed, low-memory studio audio playback with automatic teardown on pause, close, or backgrounding."
+    "Off-main-thread caching for bundled assets, local databases, and stretch pose illustrations for faster screen entry.",
+    "Smooth directional spring transitions across Daily Care, Her Care, and Essentials with stable layout sizing.",
+    "Strictly lifecycle-scoped ambient light sensor registration and automatic idle motion pause on LTPO displays to reduce battery drain.",
+    "Optimized release shrinking, zero Location/GPS or Microphone permissions, and backward-compatible v1.1.0 AES-256 encrypted vault migration."
   ],
-  "changelogText": "What's New\n• New Health hub organized into three calm tabs: Daily Care, Cycle, and Essentials.\n• Adaptive Women's Cycle & Ovulation tracker with Indian DD/MM/YYYY calendar date pickers, cycle ring, discreet reminders, Pause/Pregnancy mode, Save to Calendar, and Doctor Summary.\n• Meditation & Pranayama Studio with Anulom-Vilom, 4-7-8, Box Breathing, and Calm Timer modes, Repeat Session bell chime, Play/Pause and track switching, and 5 studio-recorded gapless ambient soundscapes (Himalayan Singing Bowl, Soft Rain, Flowing Stream, Forest Calm & Birds, Wind Chimes).\n• Daily Care suite combining Daily Vitals trends, local Medicine Reminders, Hydration tracking, and a BMI calculator.\n• Health Guides (live WHO, MoHFW, and ICMR advisories plus 6 offline bilingual guides) moved into the Menu hub.\n• Essentials Coming Soon preview highlighting curated Amazon partner picks with zero clinic markup.\n• Upgraded animated wellness icons including a sloshing water glass, blooming lotus, rippled droplet, and soft bloom chime.\n\nWhat's Fixed\n• Restored missing tap sounds across Booking mode cards, date tiles, time slots, category cards, symptom chips, and action buttons.\n• Required explicit selection of Consultation Mode, Date, Time Slot, and Problem Category on Booking Step 1 before advancing to Step 2.\n• Standardized dates across Cycle, Health Guides, Records, Doctor Summaries, and App Updates to Indian DD/MM/YYYY format.\n• Cleaned up minor typography wraps, cycle header truncation, and duplicate signs on hydration buttons.\n\nImprovements\n• Smoother 120 Hz scrolling across Health tabs by separating Cycle tracking and moving Health Guides to Menu.\n• Zero-frame LTPO idle auto-pause after 4 seconds across all new animated wellness icons.\n• Gapless, fade-smoothed, low-memory studio audio playback with automatic teardown on pause, close, or backgrounding."
+  "changelogText": "What's New\n• Daily Care Hub with unified Daily Wellness Score, 4 progress rings (Steps, Water, Sleep, Medications), and hold-and-drag card reordering, paired with the All Health Data overview (Today/7D/30D trends, weighted score breakdown, and doctor share report).\n• Redesigned Vitals Hub featuring 6 themed cards with custom icons (BP, Sugar, SpO2, Heart Rate, Weight, Temperature) and instant °C / °F unit switching.\n• Upgraded Sleep Tracker with 0–100 Sleep Score, user-selectable 3D Sleep Animals with 7-day on-device verification, 7-day trend chart, 90-minute Sleep Cycle Planner, Live Room Light Check, and custom bedtime reminders.\n• Steps & Activity tracking with on-device motion filtering, hourly and 7-day charts, and direct system permission prompt.\n• Smart Hydration tracker with ICMR-NIN daily targets, ml / L formatting, inline goal control, and daytime reminders.\n• Medication Manager with CameraX blister-strip scanner (1x/2x zoom, tap-to-focus, torch, gallery import) and offline fuzzy drug search.\n• Her Care & Guided Stretches with custom pose illustrations, cycle and pregnancy guidance, and an interactive hold/breath timer.\n• Breathing Studio with 7 clinical modes, calm hold-pause control, 15 gapless stereo soundscapes, and 5 custom vector mood faces.\n• Swipe navigation across main tabs and Health sections, full-screen onboarding, \"What's New\" sheet, and multi-tab App Tour.\n• About Doctor CME updated with Gynaecology & Obstetrics specialization and a continuous career timeline, plus an offline bilingual Legal & Privacy Center aligned with the DPDP Act.\n\nWhat's Fixed\n• Unified Daily Wellness Score calculation across Daily Care Hub and All Health Data to eliminate score mismatches.\n• Fixed BMI Height and Weight keyboard overlap with IME-safe padding and automatic bottom dock hiding while typing.\n• Preserved selected and detected Sleep Animal data when toggling bedtime reminders across midnight boundaries.\n• Replaced placeholder animal drawings with crisp MIT-licensed Microsoft Fluent 3D assets.\n\nImprovements\n• Off-main-thread caching for bundled assets, local databases, and stretch pose illustrations for faster screen entry.\n• Smooth directional spring transitions across Daily Care, Her Care, and Essentials with stable layout sizing.\n• Strictly lifecycle-scoped ambient light sensor registration and automatic idle motion pause on LTPO displays to reduce battery drain.\n• Optimized release shrinking, zero Location/GPS or Microphone permissions, and backward-compatible v1.1.0 AES-256 encrypted vault migration."
 }

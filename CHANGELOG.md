@@ -1,5 +1,31 @@
 # SB Care Book Release Notes
 
+## v1.1.1 (Build 13) — 2026-12-23
+
+### What's New
+- Daily Care Hub with unified Daily Wellness Score, 4 progress rings (Steps, Water, Sleep, Medications), and hold-and-drag card reordering, paired with the All Health Data overview (Today/7D/30D trends, weighted score breakdown, and doctor share report).
+- Redesigned Vitals Hub featuring 6 themed cards with custom icons (BP, Sugar, SpO2, Heart Rate, Weight, Temperature) and instant °C / °F unit switching.
+- Upgraded Sleep Tracker with 0–100 Sleep Score, user-selectable 3D Sleep Animals with 7-day on-device verification, 7-day trend chart, 90-minute Sleep Cycle Planner, Live Room Light Check, and custom bedtime reminders.
+- Steps & Activity tracking with on-device motion filtering, hourly and 7-day charts, and direct system permission prompt.
+- Smart Hydration tracker with ICMR-NIN daily targets, ml / L formatting, inline goal control, and daytime reminders.
+- Medication Manager with CameraX blister-strip scanner (1x/2x zoom, tap-to-focus, torch, gallery import) and offline fuzzy drug search.
+- Her Care & Guided Stretches with custom pose illustrations, cycle and pregnancy guidance, and an interactive hold/breath timer.
+- Breathing Studio with 7 clinical modes, calm hold-pause control, 15 gapless stereo soundscapes, and 5 custom vector mood faces.
+- Swipe navigation across main tabs and Health sections, full-screen onboarding, "What's New" sheet, and multi-tab App Tour.
+- About Doctor CME updated with Gynaecology & Obstetrics specialization and a continuous career timeline, plus an offline bilingual Legal & Privacy Center aligned with the DPDP Act.
+
+### What's Fixed
+- Unified Daily Wellness Score calculation across Daily Care Hub and All Health Data to eliminate score mismatches.
+- Fixed BMI Height and Weight keyboard overlap with IME-safe padding and automatic bottom dock hiding while typing.
+- Preserved selected and detected Sleep Animal data when toggling bedtime reminders across midnight boundaries.
+- Replaced placeholder animal drawings with crisp MIT-licensed Microsoft Fluent 3D assets.
+
+### Improvements
+- Off-main-thread caching for bundled assets, local databases, and stretch pose illustrations for faster screen entry.
+- Smooth directional spring transitions across Daily Care, Her Care, and Essentials with stable layout sizing.
+- Strictly lifecycle-scoped ambient light sensor registration and automatic idle motion pause on LTPO displays to reduce battery drain.
+- Optimized release shrinking, zero Location/GPS or Microphone permissions, and backward-compatible v1.1.0 AES-256 encrypted vault migration.
+
 ## v1.1.0 (Build 12) — 2026-12-21
 
 ### What's New
