@@ -1,5 +1,20 @@
 # SB CareBook Release Notes
 
+## v1.2.2 (Build 17) — 2026-12-25
+
+### What's New
+- Redesigned Her Care with at-a-glance cycle stats, custom cycle lengths (21–60 days), and always-open daily check-in.
+- Free Monthly & Yearly Cycle Reports with visual trends and PDF export.
+- 24/7 background step tracking using low-power hardware sensors.
+- Native phone Alarm Clock integration for medication reminders.
+- Smart spotlight tour highlighting newly added features after updates.
+
+### What's Fixed
+- Smarter cycle and ovulation predictions with automatic missed-month filtering.
+
+### Improvements
+- Improved background memory retention, instant app resume without splash reloads, and overall stability improvements.
+
 ## v1.2.1 (Build 16) — 2026-12-24
 
 ### Improvements

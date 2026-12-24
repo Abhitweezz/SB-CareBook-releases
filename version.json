@@ -1,15 +1,23 @@
 {
-  "versionName": "1.2.1",
-  "versionCode": 16,
-  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.2.1-b16.apk",
-  "apkSizeBytes": 80439551,
-  "sha256": "2187b9ad037f86866c7d90fc400fe58e1f8c6a8c500f398fb4738be58b7e2f82",
-  "releaseDate": "2026-12-24",
-  "title": "SB CareBook v1.2.1 (Hotfix)",
-  "whatsNew": [],
-  "whatsFixed": [],
-  "improvements": [
-    "Hotfix update: New scrollable sleep time picker with automatic morning wake-up detection, smoother Home shortcut navigation, cleaner appointment slot view, improved startup update flow, and stability improvements."
+  "versionName": "1.2.2",
+  "versionCode": 17,
+  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.2.2-b17.apk",
+  "apkSizeBytes": 59887175,
+  "sha256": "405b86d039cef83098445d8ecbefbe03ff77ecd6644495926619175e28fbd9e6",
+  "releaseDate": "2026-12-25",
+  "title": "SB CareBook v1.2.2 (Hotfix)",
+  "whatsNew": [
+    "Redesigned Her Care with at-a-glance cycle stats, custom cycle lengths (21–60 days), and always-open daily check-in.",
+    "Free Monthly & Yearly Cycle Reports with visual trends and PDF export.",
+    "24/7 background step tracking using low-power hardware sensors.",
+    "Native phone Alarm Clock integration for medication reminders.",
+    "Smart spotlight tour highlighting newly added features after updates."
   ],
-  "changelogText": "Hotfix update: New scrollable sleep time picker with automatic morning wake-up detection, smoother Home shortcut navigation, cleaner appointment slot view, improved startup update flow, and stability improvements."
+  "whatsFixed": [
+    "Smarter cycle and ovulation predictions with automatic missed-month filtering."
+  ],
+  "improvements": [
+    "Improved background memory retention, instant app resume without splash reloads, and overall stability improvements."
+  ],
+  "changelogText": "What's New\n• Redesigned Her Care with at-a-glance cycle stats, custom cycle lengths (21–60 days), and always-open daily check-in.\n• Free Monthly & Yearly Cycle Reports with visual trends and PDF export.\n• 24/7 background step tracking using low-power hardware sensors.\n• Native phone Alarm Clock integration for medication reminders.\n• Smart spotlight tour highlighting newly added features after updates.\n\nWhat's Fixed\n• Smarter cycle and ovulation predictions with automatic missed-month filtering.\n\nImprovements\n• Improved background memory retention, instant app resume without splash reloads, and overall stability improvements."
 }
