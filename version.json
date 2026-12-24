@@ -1,28 +1,15 @@
 {
-  "versionName": "1.2.0",
-  "versionCode": 15,
-  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.2.0-b15.apk",
-  "apkSizeBytes": 80423135,
-  "sha256": "84a158679edb5632e6763c5916cd4d09dfee4f13622e19e40cbd44f0bca9194f",
-  "releaseDate": "2026-12-23",
-  "whatsNew": [
-    "Neural AI Voice Coach (English & Hindi) for Guided Stretches and Her Care routines with routine intro, step-by-step pose procedure, and audio-synced Inhale/Exhale cues.",
-    "Overhauled Meditation Studio with idle start, practice-styled 3-2-1 lead-in, true Pause/Resume, Reset, incoming call auto-pause, and unguided Open Meditation timer.",
-    "Background OTA updater via WorkManager with live progress notification and instant no-cache update detection on launch.",
-    "Rotating daily wellness & doctor tip notifications with visual attachments and deep-link actions (toggleable in Settings).",
-    "Auto-triggered Hero Feature Spotlight Tour on major feature updates without interrupting minor hotfixes."
-  ],
-  "whatsFixed": [
-    "Fixed Meditation Studio overheating, toggle jitter, Open Meditation 5-second loop, and persistent media notification on close.",
-    "Fixed Daily Care Hold-to-Drag auto-scroll speed, bottom-dock stall, and accidental Pull-to-Refresh triggers.",
-    "Fixed All Health Data back navigation so Vitals, Steps, Sleep, and Improve links return to Overview instead of Daily Care home.",
-    "Fixed Her Care and Doctor Share buttons to launch the native Android Share Sheet instead of silent clipboard copy.",
-    "Fixed duplicate notification alerts and Step Tracker paused-permission status text."
-  ],
+  "versionName": "1.2.1",
+  "versionCode": 16,
+  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.2.1-b16.apk",
+  "apkSizeBytes": 80439551,
+  "sha256": "2187b9ad037f86866c7d90fc400fe58e1f8c6a8c500f398fb4738be58b7e2f82",
+  "releaseDate": "2026-12-24",
+  "title": "SB CareBook v1.2.1 (Hotfix)",
+  "whatsNew": [],
+  "whatsFixed": [],
   "improvements": [
-    "Moved Step Tracker Goal and Sleep Tracker Times into clean inline card controls.",
-    "Eliminated Guided Stretches entry lag with background pose thumbnail caching.",
-    "Improved audio focus handling, lifecycle cleanup, and release shrinking with zero Location or Microphone permissions."
+    "Hotfix update: New scrollable sleep time picker with automatic morning wake-up detection, smoother Home shortcut navigation, cleaner appointment slot view, improved startup update flow, and stability improvements."
   ],
-  "changelogText": "What's New\n• Neural AI Voice Coach (English & Hindi) for Guided Stretches and Her Care routines with routine intro, step-by-step pose procedure, and audio-synced Inhale/Exhale cues.\n• Overhauled Meditation Studio with idle start, practice-styled 3-2-1 lead-in, true Pause/Resume, Reset, incoming call auto-pause, and unguided Open Meditation timer.\n• Background OTA updater via WorkManager with live progress notification and instant no-cache update detection on launch.\n• Rotating daily wellness & doctor tip notifications with visual attachments and deep-link actions (toggleable in Settings).\n• Auto-triggered Hero Feature Spotlight Tour on major feature updates without interrupting minor hotfixes.\n\nWhat's Fixed\n• Fixed Meditation Studio overheating, toggle jitter, Open Meditation 5-second loop, and persistent media notification on close.\n• Fixed Daily Care Hold-to-Drag auto-scroll speed, bottom-dock stall, and accidental Pull-to-Refresh triggers.\n• Fixed All Health Data back navigation so Vitals, Steps, Sleep, and Improve links return to Overview instead of Daily Care home.\n• Fixed Her Care and Doctor Share buttons to launch the native Android Share Sheet instead of silent clipboard copy.\n• Fixed duplicate notification alerts and Step Tracker paused-permission status text.\n\nImprovements\n• Moved Step Tracker Goal and Sleep Tracker Times into clean inline card controls.\n• Eliminated Guided Stretches entry lag with background pose thumbnail caching.\n• Improved audio focus handling, lifecycle cleanup, and release shrinking with zero Location or Microphone permissions."
+  "changelogText": "Hotfix update: New scrollable sleep time picker with automatic morning wake-up detection, smoother Home shortcut navigation, cleaner appointment slot view, improved startup update flow, and stability improvements."
 }

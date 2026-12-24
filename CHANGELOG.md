@@ -1,5 +1,10 @@
 # SB CareBook Release Notes
 
+## v1.2.1 (Build 16) — 2026-12-24
+
+### Improvements
+- Hotfix update: New scrollable sleep time picker with automatic morning wake-up detection, smoother Home shortcut navigation, cleaner appointment slot view, improved startup update flow, and stability improvements.
+
 ## v1.2.0 (Build 15) — 2026-12-23
 
 ### What's New
