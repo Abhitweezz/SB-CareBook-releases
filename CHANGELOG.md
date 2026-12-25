@@ -1,5 +1,20 @@
 # SB CareBook Release Notes
 
+## v1.2.3 (Build 18) — 2026-12-25
+
+### What's New
+- Smarter PCOD-aware cycle intelligence with extended-gap tracking, medication-regulated mode, and plain-language phase guidance.
+- Upgraded Sleep Tracker powered by Android Sleep API, redesigned chronotype guide, clean settings, and interactive trend graphs.
+- Expanded Indian medicine catalog (BP, Diabetes, Cardiac, Thyroid & PCOD) with smart auto-dosage and flexible custom time pickers.
+- Graded Pranayama programs and warm, ear-friendly meditation soundscapes.
+
+### What's Fixed
+- Eliminated bottom navigation pill jitter on single-tap tab switching.
+- Fixed historical period end-date labels in PDF exports, clipped hero text, and Sleep Detected button alignment.
+
+### Improvements
+- Further stability, accuracy, and background RAM and thermal refinements.
+
 ## v1.2.2 (Build 17) — 2026-12-25
 
 ### What's New

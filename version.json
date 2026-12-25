@@ -1,23 +1,23 @@
 {
-  "versionName": "1.2.2",
-  "versionCode": 17,
-  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.2.2-b17.apk",
-  "apkSizeBytes": 59887175,
-  "sha256": "405b86d039cef83098445d8ecbefbe03ff77ecd6644495926619175e28fbd9e6",
+  "versionName": "1.2.3",
+  "versionCode": 18,
+  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.2.3-b18.apk",
+  "apkSizeBytes": 59921403,
+  "sha256": "13e232ed1b3b0004e31678f8478966cd2c9afc6f8c81eb778f2f80a5277a707a",
   "releaseDate": "2026-12-25",
-  "title": "SB CareBook v1.2.2 (Hotfix)",
+  "title": "SB CareBook v1.2.3 (Hotfix)",
   "whatsNew": [
-    "Redesigned Her Care with at-a-glance cycle stats, custom cycle lengths (21–60 days), and always-open daily check-in.",
-    "Free Monthly & Yearly Cycle Reports with visual trends and PDF export.",
-    "24/7 background step tracking using low-power hardware sensors.",
-    "Native phone Alarm Clock integration for medication reminders.",
-    "Smart spotlight tour highlighting newly added features after updates."
+    "Smarter PCOD-aware cycle intelligence with extended-gap tracking, medication-regulated mode, and plain-language phase guidance.",
+    "Upgraded Sleep Tracker powered by Android Sleep API, redesigned chronotype guide, clean settings, and interactive trend graphs.",
+    "Expanded Indian medicine catalog (BP, Diabetes, Cardiac, Thyroid & PCOD) with smart auto-dosage and flexible custom time pickers.",
+    "Graded Pranayama programs and warm, ear-friendly meditation soundscapes."
   ],
   "whatsFixed": [
-    "Smarter cycle and ovulation predictions with automatic missed-month filtering."
+    "Eliminated bottom navigation pill jitter on single-tap tab switching.",
+    "Fixed historical period end-date labels in PDF exports, clipped hero text, and Sleep Detected button alignment."
   ],
   "improvements": [
-    "Improved background memory retention, instant app resume without splash reloads, and overall stability improvements."
+    "Further stability, accuracy, and background RAM and thermal refinements."
   ],
-  "changelogText": "What's New\n• Redesigned Her Care with at-a-glance cycle stats, custom cycle lengths (21–60 days), and always-open daily check-in.\n• Free Monthly & Yearly Cycle Reports with visual trends and PDF export.\n• 24/7 background step tracking using low-power hardware sensors.\n• Native phone Alarm Clock integration for medication reminders.\n• Smart spotlight tour highlighting newly added features after updates.\n\nWhat's Fixed\n• Smarter cycle and ovulation predictions with automatic missed-month filtering.\n\nImprovements\n• Improved background memory retention, instant app resume without splash reloads, and overall stability improvements."
+  "changelogText": "What's New\n• Smarter PCOD-aware cycle intelligence with extended-gap tracking, medication-regulated mode, and plain-language phase guidance.\n• Upgraded Sleep Tracker powered by Android Sleep API, redesigned chronotype guide, clean settings, and interactive trend graphs.\n• Expanded Indian medicine catalog (BP, Diabetes, Cardiac, Thyroid & PCOD) with smart auto-dosage and flexible custom time pickers.\n• Graded Pranayama programs and warm, ear-friendly meditation soundscapes.\n\nWhat's Fixed\n• Eliminated bottom navigation pill jitter on single-tap tab switching.\n• Fixed historical period end-date labels in PDF exports, clipped hero text, and Sleep Detected button alignment.\n\nImprovements\n• Further stability, accuracy, and background RAM and thermal refinements."
 }
