@@ -1,5 +1,18 @@
 # SB CareBook Release Notes
 
+## v1.2.4 (Build 19)
+
+### What's New
+- **Meditation Studio:** Bespoke visuals for all 7 practices, 18 offline soundscapes, AMOLED mode, Smart PiP, and screen-off playback.
+- **Home Screen Widgets:** Redesigned frosted-glass Daily Care, Her Care, Medications, and Meditation widgets with 1-tap quick actions.
+- **Offline Medicine Catalog:** Expanded offline search to 5,620+ Allopathic and Ayurvedic medicines.
+
+### Fixes & Improvements
+- **Improved Stability & Performance:** Significantly smoother 120 FPS animations across Meditation Studio, faster responsiveness, steadier frame pacing, reduced heat buildup, lower background memory usage, and more reliable overall app stability.
+- **Pause & Resume Reliability:** Fixed an issue where resuming a paused meditation session reset the timer; stopping now cleanly closes all background services.
+- **Audio & Player Refinement:** Unified the equalizer and progress bar, balanced Ambient Sound and Phase Bell levels across all soundscapes, and simplified Studio Controls.
+- **Widget Fixes:** Fixed blank Widget Picker previews, text clipping on larger font scales, and resize alignment with no periodic background battery drain.
+
 ## v1.2.3 (Build 18) — 2026-12-25
 
 ### What's New

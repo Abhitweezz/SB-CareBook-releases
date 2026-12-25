@@ -1,23 +1,22 @@
 {
-  "versionName": "1.2.3",
-  "versionCode": 18,
-  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.2.3-b18.apk",
-  "apkSizeBytes": 59921403,
-  "sha256": "13e232ed1b3b0004e31678f8478966cd2c9afc6f8c81eb778f2f80a5277a707a",
+  "versionName": "1.2.4",
+  "versionCode": 19,
+  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.2.4-b19.apk",
+  "apkSizeBytes": 60065932,
+  "sha256": "0004c27d8488ec7a9b5dbd0579121ff9dad8b266443055d78b15e0201b9383fc",
   "releaseDate": "2026-12-25",
-  "title": "SB CareBook v1.2.3 (Hotfix)",
+  "title": "SB CareBook v1.2.4 (Hotfix)",
   "whatsNew": [
-    "Smarter PCOD-aware cycle intelligence with extended-gap tracking, medication-regulated mode, and plain-language phase guidance.",
-    "Upgraded Sleep Tracker powered by Android Sleep API, redesigned chronotype guide, clean settings, and interactive trend graphs.",
-    "Expanded Indian medicine catalog (BP, Diabetes, Cardiac, Thyroid & PCOD) with smart auto-dosage and flexible custom time pickers.",
-    "Graded Pranayama programs and warm, ear-friendly meditation soundscapes."
+    "Meditation Studio: Bespoke visuals for all 7 practices, 18 offline soundscapes, AMOLED mode, Smart PiP, and screen-off playback.",
+    "Home Screen Widgets: Redesigned frosted-glass Daily Care, Her Care, Medications, and Meditation widgets with 1-tap quick actions.",
+    "Offline Medicine Catalog: Expanded offline search to 5,620+ Allopathic and Ayurvedic medicines."
   ],
-  "whatsFixed": [
-    "Eliminated bottom navigation pill jitter on single-tap tab switching.",
-    "Fixed historical period end-date labels in PDF exports, clipped hero text, and Sleep Detected button alignment."
-  ],
+  "whatsFixed": [],
   "improvements": [
-    "Further stability, accuracy, and background RAM and thermal refinements."
+    "Improved Stability & Performance: Significantly smoother 120 FPS animations across Meditation Studio, faster responsiveness, steadier frame pacing, reduced heat buildup, lower background memory usage, and more reliable overall app stability.",
+    "Pause & Resume Reliability: Fixed an issue where resuming a paused meditation session reset the timer; stopping now cleanly closes all background services.",
+    "Audio & Player Refinement: Unified the equalizer and progress bar, balanced Ambient Sound and Phase Bell levels across all soundscapes, and simplified Studio Controls.",
+    "Widget Fixes: Fixed blank Widget Picker previews, text clipping on larger font scales, and resize alignment with no periodic background battery drain."
   ],
-  "changelogText": "What's New\n• Smarter PCOD-aware cycle intelligence with extended-gap tracking, medication-regulated mode, and plain-language phase guidance.\n• Upgraded Sleep Tracker powered by Android Sleep API, redesigned chronotype guide, clean settings, and interactive trend graphs.\n• Expanded Indian medicine catalog (BP, Diabetes, Cardiac, Thyroid & PCOD) with smart auto-dosage and flexible custom time pickers.\n• Graded Pranayama programs and warm, ear-friendly meditation soundscapes.\n\nWhat's Fixed\n• Eliminated bottom navigation pill jitter on single-tap tab switching.\n• Fixed historical period end-date labels in PDF exports, clipped hero text, and Sleep Detected button alignment.\n\nImprovements\n• Further stability, accuracy, and background RAM and thermal refinements."
+  "changelogText": "What's New\n• Meditation Studio: Bespoke visuals for all 7 practices, 18 offline soundscapes, AMOLED mode, Smart PiP, and screen-off playback.\n• Home Screen Widgets: Redesigned frosted-glass Daily Care, Her Care, Medications, and Meditation widgets with 1-tap quick actions.\n• Offline Medicine Catalog: Expanded offline search to 5,620+ Allopathic and Ayurvedic medicines.\n\nImprovements\n• Improved Stability & Performance: Significantly smoother 120 FPS animations across Meditation Studio, faster responsiveness, steadier frame pacing, reduced heat buildup, lower background memory usage, and more reliable overall app stability.\n• Pause & Resume Reliability: Fixed an issue where resuming a paused meditation session reset the timer; stopping now cleanly closes all background services.\n• Audio & Player Refinement: Unified the equalizer and progress bar, balanced Ambient Sound and Phase Bell levels across all soundscapes, and simplified Studio Controls.\n• Widget Fixes: Fixed blank Widget Picker previews, text clipping on larger font scales, and resize alignment with no periodic background battery drain."
 }
