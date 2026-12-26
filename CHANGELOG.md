@@ -1,5 +1,12 @@
 # SB CareBook Release Notes
 
+## v1.2.5 (Build 20)
+
+### Fixes & Improvements
+- **Offline Medicine Search Fixed:** Restored instant offline medicine search using the verified RX Desk list, with clean Brand Name, Strength, and Form auto-fill.
+- **Better Search Suggestions & Keyboard Alignment:** Replaced sideways scrolling suggestions with an easy-to-read vertical list that stays clearly visible above the keyboard.
+- **Smoother Add Medicine Sheet:** Fixed vertical drag stutter and jumping when scrolling or dismissing the Add Medicine sheet from the middle of the screen.
+
 ## v1.2.4 (Build 19)
 
 ### What's New

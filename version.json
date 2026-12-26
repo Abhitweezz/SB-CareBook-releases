@@ -1,22 +1,17 @@
 {
-  "versionName": "1.2.4",
-  "versionCode": 19,
-  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.2.4-b19.apk",
-  "apkSizeBytes": 60065932,
-  "sha256": "0004c27d8488ec7a9b5dbd0579121ff9dad8b266443055d78b15e0201b9383fc",
-  "releaseDate": "2026-12-25",
-  "title": "SB CareBook v1.2.4 (Hotfix)",
-  "whatsNew": [
-    "Meditation Studio: Bespoke visuals for all 7 practices, 18 offline soundscapes, AMOLED mode, Smart PiP, and screen-off playback.",
-    "Home Screen Widgets: Redesigned frosted-glass Daily Care, Her Care, Medications, and Meditation widgets with 1-tap quick actions.",
-    "Offline Medicine Catalog: Expanded offline search to 5,620+ Allopathic and Ayurvedic medicines."
-  ],
+  "versionName": "1.2.5",
+  "versionCode": 20,
+  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.2.5-b20.apk",
+  "apkSizeBytes": 60084340,
+  "sha256": "6e2c6392698b03c979be8ca1fa0e9fde56e2f1f5f7454ce4b03fe5b2670d7969",
+  "releaseDate": "2026-12-26",
+  "title": "SB CareBook v1.2.5 (Hotfix)",
+  "whatsNew": [],
   "whatsFixed": [],
   "improvements": [
-    "Improved Stability & Performance: Significantly smoother 120 FPS animations across Meditation Studio, faster responsiveness, steadier frame pacing, reduced heat buildup, lower background memory usage, and more reliable overall app stability.",
-    "Pause & Resume Reliability: Fixed an issue where resuming a paused meditation session reset the timer; stopping now cleanly closes all background services.",
-    "Audio & Player Refinement: Unified the equalizer and progress bar, balanced Ambient Sound and Phase Bell levels across all soundscapes, and simplified Studio Controls.",
-    "Widget Fixes: Fixed blank Widget Picker previews, text clipping on larger font scales, and resize alignment with no periodic background battery drain."
+    "Offline Medicine Search Fixed: Restored instant offline medicine search using the verified RX Desk list, with clean Brand Name, Strength, and Form auto-fill.",
+    "Better Search Suggestions & Keyboard Alignment: Replaced sideways scrolling suggestions with an easy-to-read vertical list that stays clearly visible above the keyboard.",
+    "Smoother Add Medicine Sheet: Fixed vertical drag stutter and jumping when scrolling or dismissing the Add Medicine sheet from the middle of the screen."
   ],
-  "changelogText": "What's New\n• Meditation Studio: Bespoke visuals for all 7 practices, 18 offline soundscapes, AMOLED mode, Smart PiP, and screen-off playback.\n• Home Screen Widgets: Redesigned frosted-glass Daily Care, Her Care, Medications, and Meditation widgets with 1-tap quick actions.\n• Offline Medicine Catalog: Expanded offline search to 5,620+ Allopathic and Ayurvedic medicines.\n\nImprovements\n• Improved Stability & Performance: Significantly smoother 120 FPS animations across Meditation Studio, faster responsiveness, steadier frame pacing, reduced heat buildup, lower background memory usage, and more reliable overall app stability.\n• Pause & Resume Reliability: Fixed an issue where resuming a paused meditation session reset the timer; stopping now cleanly closes all background services.\n• Audio & Player Refinement: Unified the equalizer and progress bar, balanced Ambient Sound and Phase Bell levels across all soundscapes, and simplified Studio Controls.\n• Widget Fixes: Fixed blank Widget Picker previews, text clipping on larger font scales, and resize alignment with no periodic background battery drain."
+  "changelogText": "Improvements\n• Offline Medicine Search Fixed: Restored instant offline medicine search using the verified RX Desk list, with clean Brand Name, Strength, and Form auto-fill.\n• Better Search Suggestions & Keyboard Alignment: Replaced sideways scrolling suggestions with an easy-to-read vertical list that stays clearly visible above the keyboard.\n• Smoother Add Medicine Sheet: Fixed vertical drag stutter and jumping when scrolling or dismissing the Add Medicine sheet from the middle of the screen."
 }
