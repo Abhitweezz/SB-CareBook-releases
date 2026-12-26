@@ -1,5 +1,18 @@
 # SB CareBook Release Notes
 
+## v1.2.7 (Build 22) — 2026-12-26
+
+### What's New
+- **Personal Health AI:** Learns your daily sleep, steps, hydration, meditation, and medicine patterns privately on-device to share personalized insights.
+- Added 35-day history tracking for hydration and meditation sessions.
+
+### Fixes
+- Fixed Hindi duration units in sleep recovery tips and summaries.
+
+### Stability & Performance
+- Reduced idle battery usage and sensor wakeups across Daily Care and Sleep Tracker.
+- Smoother scrolling, faster frame rendering, and overall stability improvements.
+
 ## v1.2.6 (Build 21) — 2026-12-26
 
 ### What's Fixed
