@@ -1,5 +1,18 @@
 # SB CareBook Release Notes
 
+## v1.2.6 (Build 21) — 2026-12-26
+
+### What's Fixed
+- Fixed an evening crash where delayed bedtime workers launched `MorningWakeForegroundService` outside the overnight window without calling `startForeground()`.
+- Prevented short overnight screen-off stillness and late-evening app opens from surfacing stale or false-positive Sleep Tracker detections.
+- Fixed dismissed same-day Sleep API suggestions being overwritten and cleared sticky Recents/notification extras so normal launches always open Home.
+- Unified all notification small icons to the monochrome white SB monogram (`ic_stat_sb_logo`) and removed the legacy shield placeholder (`ic_stat_sb_carebook`).
+- Completed Hindi localization for Theme Mode, Accent Palette, Surface Style, Reading Font Size preview heading (`डॉ. साधना विश्वास`), Sleep detection summaries, and Sleep Tracker labels.
+
+### Improvements
+- Added Android 14–16 `ForegroundServiceStartNotAllowedException` guards, `ContextCompat.RECEIVER_NOT_EXPORTED` receiver registration, and `StateFlow` composition safety fixes.
+- Prevented gyroscope and linear-accelerometer listener leaks in `StepTrackerEngine`, throttled ambient light sensor updates, and added explicit R8 keep rules for Sleep and Step background components.
+
 ## v1.2.5 (Build 20)
 
 ### Fixes & Improvements

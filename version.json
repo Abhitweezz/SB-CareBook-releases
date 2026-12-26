@@ -1,17 +1,22 @@
 {
-  "versionName": "1.2.5",
-  "versionCode": 20,
-  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.2.5-b20.apk",
-  "apkSizeBytes": 60084340,
-  "sha256": "6e2c6392698b03c979be8ca1fa0e9fde56e2f1f5f7454ce4b03fe5b2670d7969",
+  "versionName": "1.2.6",
+  "versionCode": 21,
+  "apkUrl": "https://raw.githubusercontent.com/Abhitweezz/SB-CareBook-releases/main/SB-Care-Book-v1.2.6-b21.apk",
+  "apkSizeBytes": 60083680,
+  "sha256": "2ea2d4ee03957b4e32e0837901b3782e9d616c484494cf2b390379b1388f66a8",
   "releaseDate": "2026-12-26",
-  "title": "SB CareBook v1.2.5 (Hotfix)",
+  "title": "SB CareBook v1.2.6 (Hotfix)",
   "whatsNew": [],
-  "whatsFixed": [],
-  "improvements": [
-    "Offline Medicine Search Fixed: Restored instant offline medicine search using the verified RX Desk list, with clean Brand Name, Strength, and Form auto-fill.",
-    "Better Search Suggestions & Keyboard Alignment: Replaced sideways scrolling suggestions with an easy-to-read vertical list that stays clearly visible above the keyboard.",
-    "Smoother Add Medicine Sheet: Fixed vertical drag stutter and jumping when scrolling or dismissing the Add Medicine sheet from the middle of the screen."
+  "whatsFixed": [
+    "Fixed an evening crash where delayed bedtime workers launched `MorningWakeForegroundService` outside the overnight window without calling `startForeground()`.",
+    "Prevented short overnight screen-off stillness and late-evening app opens from surfacing stale or false-positive Sleep Tracker detections.",
+    "Fixed dismissed same-day Sleep API suggestions being overwritten and cleared sticky Recents/notification extras so normal launches always open Home.",
+    "Unified all notification small icons to the monochrome white SB monogram (`ic_stat_sb_logo`) and removed the legacy shield placeholder (`ic_stat_sb_carebook`).",
+    "Completed Hindi localization for Theme Mode, Accent Palette, Surface Style, Reading Font Size preview heading (`डॉ. साधना विश्वास`), Sleep detection summaries, and Sleep Tracker labels."
   ],
-  "changelogText": "Improvements\n• Offline Medicine Search Fixed: Restored instant offline medicine search using the verified RX Desk list, with clean Brand Name, Strength, and Form auto-fill.\n• Better Search Suggestions & Keyboard Alignment: Replaced sideways scrolling suggestions with an easy-to-read vertical list that stays clearly visible above the keyboard.\n• Smoother Add Medicine Sheet: Fixed vertical drag stutter and jumping when scrolling or dismissing the Add Medicine sheet from the middle of the screen."
+  "improvements": [
+    "Added Android 14–16 `ForegroundServiceStartNotAllowedException` guards, `ContextCompat.RECEIVER_NOT_EXPORTED` receiver registration, and `StateFlow` composition safety fixes.",
+    "Prevented gyroscope and linear-accelerometer listener leaks in `StepTrackerEngine`, throttled ambient light sensor updates, and added explicit R8 keep rules for Sleep and Step background components."
+  ],
+  "changelogText": "What's Fixed\n• Fixed an evening crash where delayed bedtime workers launched `MorningWakeForegroundService` outside the overnight window without calling `startForeground()`.\n• Prevented short overnight screen-off stillness and late-evening app opens from surfacing stale or false-positive Sleep Tracker detections.\n• Fixed dismissed same-day Sleep API suggestions being overwritten and cleared sticky Recents/notification extras so normal launches always open Home.\n• Unified all notification small icons to the monochrome white SB monogram (`ic_stat_sb_logo`) and removed the legacy shield placeholder (`ic_stat_sb_carebook`).\n• Completed Hindi localization for Theme Mode, Accent Palette, Surface Style, Reading Font Size preview heading (`डॉ. साधना विश्वास`), Sleep detection summaries, and Sleep Tracker labels.\n\nImprovements\n• Added Android 14–16 `ForegroundServiceStartNotAllowedException` guards, `ContextCompat.RECEIVER_NOT_EXPORTED` receiver registration, and `StateFlow` composition safety fixes.\n• Prevented gyroscope and linear-accelerometer listener leaks in `StepTrackerEngine`, throttled ambient light sensor updates, and added explicit R8 keep rules for Sleep and Step background components."
 }
