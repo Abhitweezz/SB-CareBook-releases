@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#000000" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>SB CareBook Stats</title>
+  <style>
+    :root {
+      --bg: #000000;
+      --surface: #0e1411;
+      --surface-2: #141d19;
+      --border: #203028;
+      --text: #f3f7f4;
+      --muted: #8ea398;
+      --accent: #34ce96;
+      --accent-soft: rgba(52, 206, 150, 0.14);
+      --gold: #e6ca86;
+      --danger: #f87171;
+      --danger-soft: rgba(248, 113, 113, 0.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      min-height: 100vh;
+      padding: max(18px, env(safe-area-inset-top)) 16px max(28px, env(safe-area-inset-bottom));
+      line-height: 1.45;
+    }
+    .wrap { max-width: 680px; margin: 0 auto; }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .brand { display: flex; flex-direction: column; gap: 2px; }
+    .brand h1 { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.02em; }
+    .brand .sub { font-size: 0.78rem; color: var(--muted); }
+    .btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.12s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+    .btn:active { transform: scale(0.96); }
+    .btn:hover { border-color: var(--accent); }
+    .btn:disabled { opacity: 0.55; cursor: default; }
+    .kpis {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .kpi {
+      background: linear-gradient(160deg, var(--surface-2), var(--surface));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 16px;
+    }
+    .kpi .label { font-size: 0.74rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; font-weight: 600; }
+    .kpi .value {
+      font-size: 2rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      margin-top: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+    .kpi.latest .value { color: var(--accent); }
+    .kpi.total .value { color: var(--gold); }
+    .kpi .meta { font-size: 0.76rem; color: var(--muted); margin-top: 4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .banner {
+      display: none;
+      background: var(--danger-soft);
+      border: 1px solid rgba(248, 113, 113, 0.35);
+      color: #fecaca;
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 0.84rem;
+      margin-bottom: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    .card-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 16px;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.82rem;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+    .list { display: flex; flex-direction: column; }
+    .row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 13px 16px;
+      border-bottom: 1px solid rgba(32, 48, 40, 0.6);
+    }
+    .row:last-child { border-bottom: none; }
+    .row-left { min-width: 0; }
+    .ver {
+      font-size: 0.96rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .badge {
+      font-size: 0.66rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 7px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .date { font-size: 0.78rem; color: var(--muted); margin-top: 2px; }
+    .dl {
+      text-align: right;
+      font-size: 1.05rem;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      color: var(--text);
+      white-space: nowrap;
+    }
+    .dl span { display: block; font-size: 0.68rem; font-weight: 500; color: var(--muted); }
+    .empty { padding: 28px 16px; text-align: center; color: var(--muted); font-size: 0.9rem; }
+    footer {
+      text-align: center;
+      font-size: 0.74rem;
+      color: var(--muted);
+      margin-top: 16px;
+    }
+    @media (max-width: 380px) {
+      .kpis { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <h1>SB CareBook Stats</h1>
+        <div class="sub" id="updatedAt">Loading live GitHub Releases…</div>
+      </div>
+      <button class="btn" id="refreshBtn" type="button" aria-label="Refresh stats">↻ Refresh</button>
+    </header>
+
+    <div class="banner" id="errorBanner" role="alert"></div>
+
+    <section class="kpis" aria-label="Download totals">
+      <div class="kpi latest">
+        <div class="label">Latest Release</div>
+        <div class="value" id="latestCount">—</div>
+        <div class="meta" id="latestTag">—</div>
+      </div>
+      <div class="kpi total">
+        <div class="label">Total All-Time</div>
+        <div class="value" id="totalCount">—</div>
+        <div class="meta" id="releaseCount">—</div>
+      </div>
+    </section>
+
+    <section class="card" aria-label="All releases">
+      <div class="card-head">
+        <span>Release</span>
+        <span>APK Downloads</span>
+      </div>
+      <div class="list" id="releaseList">
+        <div class="empty">Fetching release data…</div>
+      </div>
+    </section>
+
+    <footer>Direct GitHub Releases counter • Times shown in IST (Asia/Kolkata)</footer>
+  </div>
+
+  <script>
+    const API_URL = "https://api.github.com/repos/Abhitweezz/SB-CareBook-releases/releases?per_page=100";
+    const istFmt = new Intl.DateTimeFormat("en-IN", {
+      timeZone: "Asia/Kolkata",
+      day: "2-digit",
+      month: "short",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+      hour12: true
+    });
+
+    const elUpdated = document.getElementById("updatedAt");
+    const elLatestCount = document.getElementById("latestCount");
+    const elLatestTag = document.getElementById("latestTag");
+    const elTotalCount = document.getElementById("totalCount");
+    const elReleaseCount = document.getElementById("releaseCount");
+    const elList = document.getElementById("releaseList");
+    const elError = document.getElementById("errorBanner");
+    const elBtn = document.getElementById("refreshBtn");
+
+    function showError(msg) {
+      elError.textContent = msg;
+      elError.style.display = "block";
+    }
+
+    function clearError() {
+      elError.style.display = "none";
+      elError.textContent = "";
+    }
+
+    async function loadStats() {
+      elBtn.disabled = true;
+      elBtn.textContent = "Loading…";
+      clearError();
+      try {
+        const res = await fetch(API_URL, {
+          headers: { "Accept": "application/vnd.github+json" },
+          cache: "no-store"
+        });
+        if (res.status === 403 || res.status === 429) {
+          const reset = res.headers.get("X-RateLimit-Reset");
+          let extra = "";
+          if (reset) {
+            const resetTime = istFmt.format(new Date(Number(reset) * 1000));
+            extra = ` Resets around ${resetTime} IST.`;
+          }
+          showError(`GitHub's free API limit (60 requests/hr per IP) was reached. Please wait a bit and tap Refresh.${extra}`);
+          elUpdated.textContent = "Rate-limited";
+          return;
+        }
+        if (!res.ok) {
+          throw new Error(`HTTP ${res.status}`);
+        }
+        const releases = await res.json();
+        if (!Array.isArray(releases) || releases.length === 0) {
+          elList.innerHTML = '<div class="empty">No releases found.</div>';
+          return;
+        }
+
+        let total = 0;
+        let latestDl = 0;
+        let latestTag = "—";
+        elList.innerHTML = "";
+
+        releases.forEach((rel, idx) => {
+          const assets = Array.isArray(rel.assets) ? rel.assets : [];
+          const dl = assets
+            .filter(a => typeof a.name === "string" && a.name.toLowerCase().endsWith(".apk"))
+            .reduce((sum, a) => sum + (Number(a.download_count) || 0), 0);
+          total += dl;
+          if (idx === 0) {
+            latestDl = dl;
+            latestTag = rel.tag_name || "Latest";
+          }
+
+          const dateStr = rel.published_at ? istFmt.format(new Date(rel.published_at)) : "Unknown date";
+          const row = document.createElement("div");
+          row.className = "row";
+
+          const left = document.createElement("div");
+          left.className = "row-left";
+          const ver = document.createElement("div");
+          ver.className = "ver";
+          ver.textContent = rel.tag_name || rel.name || "Release";
+          if (idx === 0) {
+            const badge = document.createElement("span");
+            badge.className = "badge";
+            badge.textContent = "Latest";
+            ver.appendChild(badge);
+          }
+          const dt = document.createElement("div");
+          dt.className = "date";
+          dt.textContent = `${dateStr} IST`;
+          left.appendChild(ver);
+          left.appendChild(dt);
+
+          const right = document.createElement("div");
+          right.className = "dl";
+          right.textContent = dl.toLocaleString("en-IN");
+          const unit = document.createElement("span");
+          unit.textContent = dl === 1 ? "download" : "downloads";
+          right.appendChild(unit);
+
+          row.appendChild(left);
+          row.appendChild(right);
+          elList.appendChild(row);
+        });
+
+        elLatestCount.textContent = latestDl.toLocaleString("en-IN");
+        elLatestTag.textContent = latestTag;
+        elTotalCount.textContent = total.toLocaleString("en-IN");
+        elReleaseCount.textContent = `Across ${releases.length} releases`;
+        elUpdated.textContent = `Updated ${istFmt.format(new Date())} IST`;
+      } catch (err) {
+        showError(`Could not load stats (${err.message || "network error"}). Please try again.`);
+        elUpdated.textContent = "Update failed";
+      } finally {
+        elBtn.disabled = false;
+        elBtn.textContent = "↻ Refresh";
+      }
+    }
+
+    elBtn.addEventListener("click", loadStats);
+    loadStats();
+  </script>
+</body>
+</html>
