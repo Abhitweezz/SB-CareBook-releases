@@ -1,5 +1,22 @@
 # SB CareBook Release Notes
 
+## v1.2.8 (Build 23) — 2026-12-30
+
+### What's New
+- Redesigned home-screen widgets with a Frosted Glass × Material 3 Expressive look — Daily Bento (4×2), responsive Compact Pulse (2×2 / 4×2), Her Care (4×2), and Medications (4×2) featuring live progress rings, sleep timeline bars, and wallpaper-adaptive light/dark surfaces.
+- Added optional Ovulation / Fertile sign and PMS check-in chips inside the Her Care log sheet for sharper luteal-phase cycle anchoring.
+- Added a one-time contextual Background Tracking sheet with a quiet toggle inside Menu → Security.
+
+### What's Fixed
+- Fixed morning wake times defaulting to app-open time — rebuilt the offline Sleep Engine with 4-signal fusion (Play Services Sleep API, screen/unlock events, upright pickup check, and 1-min step wake anchor) with exact-minute duration display.
+- Fixed false sleep splits and bedtime errors — brief midnight time checks (<3m) and bathroom breaks now coalesce cleanly, screen-on scrolling vetoes false bedtime, and daytime naps no longer overwrite overnight sleep.
+- Fixed step loss after swipe-kills/reboots and vehicle inflation — upgraded offline step tracking to hardware-batched LocalRecordingClient with IN_VEHICLE/ON_BICYCLE vibration filtering, clean midnight rollovers, and duplicate-count prevention.
+- Fixed in-app OTA updater UX — throttled ON_RESUME update checks now detect new releases when returning from background (with version-scoped "Later" handling), and tapping Download/Install shows instant Connecting/Verifying feedback with faster 64 KB off-main-thread SHA-256 verification.
+
+### Improvements
+- Improved Her Care cycle forecasting with outlier-resistant EWMA, personal variability windows, and atomic recalculation on out-of-order edits.
+- Stability & performance improvements: zero-data-loss vault v1→v2 & indexed SQLite sensor DB migration from v1.2.7, SQLite timestamp indexing with automatic 14-day retention pruning, bounded widget Binder payloads (<250 KB with zero text in Bitmaps), strict sensor/WakeLock lifecycle cleanup, paused off-screen decorative animations, and R8/ProGuard hardening for near-zero idle CPU and thermal overhead.
+
 ## v1.2.7 (Build 22) — 2026-12-26
 
 ### What's New

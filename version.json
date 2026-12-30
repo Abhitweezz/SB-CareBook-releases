@@ -1,21 +1,25 @@
 {
-  "versionName": "1.2.7",
-  "versionCode": 22,
-  "apkUrl": "https://github.com/Abhitweezz/SB-CareBook-releases/releases/download/v1.2.7-b22/SB-Care-Book-v1.2.7-b22.apk",
-  "apkSizeBytes": 60116448,
-  "sha256": "8176823b10a413dc7ade7e32b4e182a3d9677e13a2f4dc812cb41a404f47ea7f",
-  "releaseDate": "2026-12-26",
-  "title": "SB CareBook v1.2.7 (Hotfix)",
+  "versionName": "1.2.8",
+  "versionCode": 23,
+  "apkUrl": "https://github.com/Abhitweezz/SB-CareBook-releases/releases/download/v1.2.8-b23/SB-Care-Book-v1.2.8-b23.apk",
+  "apkSizeBytes": 60273390,
+  "sha256": "f9fe54566e03b6718e2fa5736d67cc345ce0280bc529c4ff44e250bee8a504fc",
+  "releaseDate": "2026-12-30",
+  "title": "SB CareBook v1.2.8 (Hotfix)",
   "whatsNew": [
-    "Personal Health AI: Learns your daily sleep, steps, hydration, meditation, and medicine patterns privately on-device to share personalized insights.",
-    "Added 35-day history tracking for hydration and meditation sessions."
+    "Redesigned home-screen widgets with a Frosted Glass × Material 3 Expressive look — Daily Bento (4×2), responsive Compact Pulse (2×2 / 4×2), Her Care (4×2), and Medications (4×2) featuring live progress rings, sleep timeline bars, and wallpaper-adaptive light/dark surfaces.",
+    "Added optional Ovulation / Fertile sign and PMS check-in chips inside the Her Care log sheet for sharper luteal-phase cycle anchoring.",
+    "Added a one-time contextual Background Tracking sheet with a quiet toggle inside Menu → Security."
   ],
   "whatsFixed": [
-    "Fixed Hindi duration units in sleep recovery tips and summaries."
+    "Fixed morning wake times defaulting to app-open time — rebuilt the offline Sleep Engine with 4-signal fusion (Play Services Sleep API, screen/unlock events, upright pickup check, and 1-min step wake anchor) with exact-minute duration display.",
+    "Fixed false sleep splits and bedtime errors — brief midnight time checks (<3m) and bathroom breaks now coalesce cleanly, screen-on scrolling vetoes false bedtime, and daytime naps no longer overwrite overnight sleep.",
+    "Fixed step loss after swipe-kills/reboots and vehicle inflation — upgraded offline step tracking to hardware-batched LocalRecordingClient with IN_VEHICLE/ON_BICYCLE vibration filtering, clean midnight rollovers, and duplicate-count prevention.",
+    "Fixed in-app OTA updater UX — throttled ON_RESUME update checks now detect new releases when returning from background (with version-scoped \"Later\" handling), and tapping Download/Install shows instant Connecting/Verifying feedback with faster 64 KB off-main-thread SHA-256 verification."
   ],
   "improvements": [
-    "Reduced idle battery usage and sensor wakeups across Daily Care and Sleep Tracker.",
-    "Smoother scrolling, faster frame rendering, and overall stability improvements."
+    "Improved Her Care cycle forecasting with outlier-resistant EWMA, personal variability windows, and atomic recalculation on out-of-order edits.",
+    "Stability & performance improvements: zero-data-loss vault v1→v2 & indexed SQLite sensor DB migration from v1.2.7, SQLite timestamp indexing with automatic 14-day retention pruning, bounded widget Binder payloads (<250 KB with zero text in Bitmaps), strict sensor/WakeLock lifecycle cleanup, paused off-screen decorative animations, and R8/ProGuard hardening for near-zero idle CPU and thermal overhead."
   ],
-  "changelogText": "What's New\n• Personal Health AI: Learns your daily sleep, steps, hydration, meditation, and medicine patterns privately on-device to share personalized insights.\n• Added 35-day history tracking for hydration and meditation sessions.\n\nWhat's Fixed\n• Fixed Hindi duration units in sleep recovery tips and summaries.\n\nImprovements\n• Reduced idle battery usage and sensor wakeups across Daily Care and Sleep Tracker.\n• Smoother scrolling, faster frame rendering, and overall stability improvements."
+  "changelogText": "What's New\n• Redesigned home-screen widgets with a Frosted Glass × Material 3 Expressive look — Daily Bento (4×2), responsive Compact Pulse (2×2 / 4×2), Her Care (4×2), and Medications (4×2) featuring live progress rings, sleep timeline bars, and wallpaper-adaptive light/dark surfaces.\n• Added optional Ovulation / Fertile sign and PMS check-in chips inside the Her Care log sheet for sharper luteal-phase cycle anchoring.\n• Added a one-time contextual Background Tracking sheet with a quiet toggle inside Menu → Security.\n\nWhat's Fixed\n• Fixed morning wake times defaulting to app-open time — rebuilt the offline Sleep Engine with 4-signal fusion (Play Services Sleep API, screen/unlock events, upright pickup check, and 1-min step wake anchor) with exact-minute duration display.\n• Fixed false sleep splits and bedtime errors — brief midnight time checks (<3m) and bathroom breaks now coalesce cleanly, screen-on scrolling vetoes false bedtime, and daytime naps no longer overwrite overnight sleep.\n• Fixed step loss after swipe-kills/reboots and vehicle inflation — upgraded offline step tracking to hardware-batched LocalRecordingClient with IN_VEHICLE/ON_BICYCLE vibration filtering, clean midnight rollovers, and duplicate-count prevention.\n• Fixed in-app OTA updater UX — throttled ON_RESUME update checks now detect new releases when returning from background (with version-scoped \"Later\" handling), and tapping Download/Install shows instant Connecting/Verifying feedback with faster 64 KB off-main-thread SHA-256 verification.\n\nImprovements\n• Improved Her Care cycle forecasting with outlier-resistant EWMA, personal variability windows, and atomic recalculation on out-of-order edits.\n• Stability & performance improvements: zero-data-loss vault v1→v2 & indexed SQLite sensor DB migration from v1.2.7, SQLite timestamp indexing with automatic 14-day retention pruning, bounded widget Binder payloads (<250 KB with zero text in Bitmaps), strict sensor/WakeLock lifecycle cleanup, paused off-screen decorative animations, and R8/ProGuard hardening for near-zero idle CPU and thermal overhead."
 }
