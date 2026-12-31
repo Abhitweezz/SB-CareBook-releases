@@ -1,5 +1,19 @@
 # SB CareBook Release Notes
 
+## v1.2.9 (Build 24) — 2026-12-31
+
+### What's Fixed
+- **Critical Overnight Sleep Detection Fix:** Resolved a critical issue where automatic sleep logs could be missed when Android's battery management paused background processes overnight. Sleep tracking now uses multi-signal fallback detection to capture sessions reliably even under strict system restrictions.
+- **Morning Snooze & Wake-Up Accuracy:** Fixed an edge case where brief early-morning phone checks, charger plug-ins, or morning-only screen activity could delay the sleep confirmation banner or misread wake times.
+- **Android 15/16 Background Stability & Storage Sync:** Fixed a background data-write conflict in local health storage and added Android 15/16 foreground service timeout safeguards to prevent unexpected overnight service stops.
+- **Post-Update & Device Restart Continuity:** Fixed an issue where overnight wake-detection monitoring did not automatically re-arm after an app update or phone reboot.
+- **Ask Sana Midnight Counter & Her Care Edge Cases:** Fixed a midnight rollover bug that could lock Ask Sana's daily limit across day changes, prevented fertile-window date inversion on longer logged periods, and fixed unrounded decimal drift when toggling Vitals temperature between °C and °F.
+
+### Improvements
+- **Late-Night & Extended Sleep Schedules:** Expanded overnight detection windows to accurately support late-night bedtimes (up to 5:00 AM), extended morning wake-ups (up to 2:30 PM), and smooth midnight/year-end transitions across sleep and 7-day step charts.
+- **Instant Refresh & Live Chart Preview:** Opening Sleep Tracker now reconciles overnight sleep data immediately and displays a subtle preview bar on the 7-day chart while a detected session awaits confirmation.
+- **Optimized Sensor Sync & Charger Detection:** Refined background sensor registration cadence to prevent unnecessary API resets and added charger-connection awareness so plugging in your phone isn't mistaken for waking up.
+
 ## v1.2.8 (Build 23) — 2026-12-30
 
 ### What's New
