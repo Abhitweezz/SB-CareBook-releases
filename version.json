@@ -1,7 +1,9 @@
 {
   "versionName": "1.2.9",
   "versionCode": 24,
-  "apkUrl": "https://github.com/Abhitweezz/SB-CareBook-releases/releases/download/v1.2.9-b24/SB-Care-Book-v1.2.9-b24.apk",
+  "tag": "v1.2.9-b24",
+  "apkUrl": "https://drsadhanabiswas.pages.dev/download?src=ota",
+  "directApkUrl": "https://github.com/Abhitweezz/SB-CareBook-releases/releases/download/v1.2.9-b24/SB-Care-Book-v1.2.9-b24.apk",
   "apkSizeBytes": 60306206,
   "sha256": "d7a26883bbeca6c8a1b71f175003eccd4957cae214f1eb1d899d566b74a60777",
   "releaseDate": "2026-12-31",
